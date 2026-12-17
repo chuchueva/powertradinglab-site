@@ -108,3 +108,16 @@ details.zone > summary::before { content: "\25B8"; display: inline-block; width:
 details.zone[open] > summary::before { transform: rotate(90deg); }
 .z-brief { display: block; margin-left: 1.2em; font-size: 0.85rem; color: var(--grey); }
 details.zone[open] { padding-bottom: 16px; }
+/* Portfolio */
+th.grp { text-align: center; border-bottom: 1px solid var(--rule); }
+tr.total th, tr.total td { border-top: 2px solid var(--ink); font-weight: 600; }
+.legend { font-size: 0.9rem; color: var(--ink); margin: 8px 0 0; }
+.legend .key { margin-right: 18px; white-space: nowrap; }
+.legend .swatch { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 6px; }
+table.pf-actions { table-layout: fixed; width: 100%; min-width: 720px; }
+table.pf-actions col.c-zone { width: 10%; }
+table.pf-actions col.c-day { width: 14%; }
+table.pf-actions col.c-num { width: 11%; }
+table.pf-actions col.c-file { width: 10%; }
+table.pf-actions th.grp { white-space: normal; }
+tr.total th, tr.total td { border-bottom: none; }
