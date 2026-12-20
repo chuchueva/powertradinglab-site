@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tradinglab kind="score" area="CZ" delivery_day="2026-11-14">
+  <knownby_ts>2026-12-20T10:43:57Z</knownby_ts>
+  <calc_iteration>2</calc_iteration>
+  <version schema="6" methodology="4" />
+  <parameters n_days_trailing_bias_default="3" final_day_of_month="20" run_time_utc="10:40" causality="as_of" />
+  <publisher name="PowerTradingLab" url="https://powertradinglab.org" />
+  <unit>EUR per 1 MW of trading quantity</unit>
+  <action_codes>+1 = buy on the day-ahead auction and settle in imbalance; -1 = sell. The attribute is absent when no action was issued.</action_codes>
+  <attribution>Derived from data published on the ENTSO-E Transparency Platform (transparency.entsoe.eu). Imbalance prices (A85) are reused under CC-BY 4.0. Day-ahead prices (A44) belong to the respective power exchanges and are NOT republished here — this file contains only values derived from them.</attribution>
+  <notice>This file reports a measurement of market conditions, not a trading recommendation and not investment advice.</notice>
+  <totals trailing_bias_value="-308.0319" extractable_value="1708.7014" adverse_value="-1708.7014" passive_da_buy_value="-550.7557" passive_da_sell_value="550.7557" />
+  <points count="96">
+    <p ts="2026-11-13T23:00:00Z" action="1" trailing_bias_value="11.2817" extractable_value="11.2817" adverse_value="-11.2817" passive_da_buy_value="11.2817" passive_da_sell_value="-11.2817" />
+    <p ts="2026-11-13T23:15:00Z" action="1" trailing_bias_value="12.8791" extractable_value="12.8791" adverse_value="-12.8791" passive_da_buy_value="12.8791" passive_da_sell_value="-12.8791" />
+    <p ts="2026-11-13T23:30:00Z" action="1" trailing_bias_value="0.5287" extractable_value="0.5287" adverse_value="-0.5287" passive_da_buy_value="0.5287" passive_da_sell_value="-0.5287" />
+    <p ts="2026-11-13T23:45:00Z" action="1" trailing_bias_value="7.0213" extractable_value="7.0213" adverse_value="-7.0213" passive_da_buy_value="7.0213" passive_da_sell_value="-7.0213" />
+    <p ts="2026-11-14T00:00:00Z" action="-1" trailing_bias_value="-5.7323" extractable_value="5.7323" adverse_value="-5.7323" passive_da_buy_value="5.7323" passive_da_sell_value="-5.7323" />
+    <p ts="2026-11-14T00:15:00Z" action="-1" trailing_bias_value="-38.5878" extractable_value="38.5878" adverse_value="-38.5878" passive_da_buy_value="38.5878" passive_da_sell_value="-38.5878" />
+    <p ts="2026-11-14T00:30:00Z" action="-1" trailing_bias_value="-10.8323" extractable_value="10.8323" adverse_value="-10.8323" passive_da_buy_value="10.8323" passive_da_sell_value="-10.8323" />
+    <p ts="2026-11-14T00:45:00Z" action="-1" trailing_bias_value="-26.0759" extractable_value="26.0759" adverse_value="-26.0759" passive_da_buy_value="26.0759" passive_da_sell_value="-26.0759" />
+    <p ts="2026-11-14T01:00:00Z" action="-1" trailing_bias_value="-70.8482" extractable_value="70.8482" adverse_value="-70.8482" passive_da_buy_value="70.8482" passive_da_sell_value="-70.8482" />
+    <p ts="2026-11-14T01:15:00Z" action="-1" trailing_bias_value="-47.6607" extractable_value="47.6607" adverse_value="-47.6607" passive_da_buy_value="47.6607" passive_da_sell_value="-47.6607" />
+    <p ts="2026-11-14T01:30:00Z" action="-1" trailing_bias_value="-25.4404" extractable_value="25.4404" adverse_value="-25.4404" passive_da_buy_value="25.4404" passive_da_sell_value="-25.4404" />
+    <p ts="2026-11-14T01:45:00Z" action="-1" trailing_bias_value="-42.0600" extractable_value="42.0600" adverse_value="-42.0600" passive_da_buy_value="42.0600" passive_da_sell_value="-42.0600" />
+    <p ts="2026-11-14T02:00:00Z" action="-1" trailing_bias_value="-56.5130" extractable_value="56.5130" adverse_value="-56.5130" passive_da_buy_value="56.5130" passive_da_sell_value="-56.5130" />
+    <p ts="2026-11-14T02:15:00Z" action="-1" trailing_bias_value="-51.6237" extractable_value="51.6237" adverse_value="-51.6237" passive_da_buy_value="51.6237" passive_da_sell_value="-51.6237" />
+    <p ts="2026-11-14T02:30:00Z" action="-1" trailing_bias_value="-41.8525" extractable_value="41.8525" adverse_value="-41.8525" passive_da_buy_value="41.8525" passive_da_sell_value="-41.8525" />
+    <p ts="2026-11-14T02:45:00Z" action="-1" trailing_bias_value="-43.3358" extractable_value="43.3358" adverse_value="-43.3358" passive_da_buy_value="43.3358" passive_da_sell_value="-43.3358" />
+    <p ts="2026-11-14T03:00:00Z" action="1" trailing_bias_value="-1.7615" extractable_value="1.7615" adverse_value="-1.7615" passive_da_buy_value="-1.7615" passive_da_sell_value="1.7615" />
+    <p ts="2026-11-14T03:15:00Z" action="1" trailing_bias_value="12.8834" extractable_value="12.8834" adverse_value="-12.8834" passive_da_buy_value="12.8834" passive_da_sell_value="-12.8834" />
+    <p ts="2026-11-14T03:30:00Z" action="1" trailing_bias_value="-2.8745" extractable_value="2.8745" adverse_value="-2.8745" passive_da_buy_value="-2.8745" passive_da_sell_value="2.8745" />
+    <p ts="2026-11-14T03:45:00Z" action="1" trailing_bias_value="-0.3977" extractable_value="0.3977" adverse_value="-0.3977" passive_da_buy_value="-0.3977" passive_da_sell_value="0.3977" />
+    <p ts="2026-11-14T04:00:00Z" action="-1" trailing_bias_value="-23.8612" extractable_value="23.8612" adverse_value="-23.8612" passive_da_buy_value="23.8612" passive_da_sell_value="-23.8612" />
+    <p ts="2026-11-14T04:15:00Z" action="-1" trailing_bias_value="-2.9571" extractable_value="2.9571" adverse_value="-2.9571" passive_da_buy_value="2.9571" passive_da_sell_value="-2.9571" />
+    <p ts="2026-11-14T04:30:00Z" action="-1" trailing_bias_value="0.2921" extractable_value="0.2921" adverse_value="-0.2921" passive_da_buy_value="-0.2921" passive_da_sell_value="0.2921" />
+    <p ts="2026-11-14T04:45:00Z" action="-1" trailing_bias_value="49.6250" extractable_value="49.6250" adverse_value="-49.6250" passive_da_buy_value="-49.6250" passive_da_sell_value="49.6250" />
+    <p ts="2026-11-14T05:00:00Z" action="-1" trailing_bias_value="50.3175" extractable_value="50.3175" adverse_value="-50.3175" passive_da_buy_value="-50.3175" passive_da_sell_value="50.3175" />
+    <p ts="2026-11-14T05:15:00Z" action="-1" trailing_bias_value="0.2692" extractable_value="0.2692" adverse_value="-0.2692" passive_da_buy_value="-0.2692" passive_da_sell_value="0.2692" />
+    <p ts="2026-11-14T05:30:00Z" action="-1" trailing_bias_value="-3.8351" extractable_value="3.8351" adverse_value="-3.8351" passive_da_buy_value="3.8351" passive_da_sell_value="-3.8351" />
+    <p ts="2026-11-14T05:45:00Z" action="-1" trailing_bias_value="-3.7037" extractable_value="3.7037" adverse_value="-3.7037" passive_da_buy_value="3.7037" passive_da_sell_value="-3.7037" />
+    <p ts="2026-11-14T06:00:00Z" action="1" trailing_bias_value="-2.2939" extractable_value="2.2939" adverse_value="-2.2939" passive_da_buy_value="-2.2939" passive_da_sell_value="2.2939" />
+    <p ts="2026-11-14T06:15:00Z" action="1" trailing_bias_value="-3.5797" extractable_value="3.5797" adverse_value="-3.5797" passive_da_buy_value="-3.5797" passive_da_sell_value="3.5797" />
+    <p ts="2026-11-14T06:30:00Z" action="1" trailing_bias_value="-6.0038" extractable_value="6.0038" adverse_value="-6.0038" passive_da_buy_value="-6.0038" passive_da_sell_value="6.0038" />
+    <p ts="2026-11-14T06:45:00Z" action="1" trailing_bias_value="8.3776" extractable_value="8.3776" adverse_value="-8.3776" passive_da_buy_value="8.3776" passive_da_sell_value="-8.3776" />
+    <p ts="2026-11-14T07:00:00Z" action="1" trailing_bias_value="-10.1804" extractable_value="10.1804" adverse_value="-10.1804" passive_da_buy_value="-10.1804" passive_da_sell_value="10.1804" />
+    <p ts="2026-11-14T07:15:00Z" action="1" trailing_bias_value="-56.3600" extractable_value="56.3600" adverse_value="-56.3600" passive_da_buy_value="-56.3600" passive_da_sell_value="56.3600" />
+    <p ts="2026-11-14T07:30:00Z" action="1" trailing_bias_value="-54.5875" extractable_value="54.5875" adverse_value="-54.5875" passive_da_buy_value="-54.5875" passive_da_sell_value="54.5875" />
+    <p ts="2026-11-14T07:45:00Z" action="1" trailing_bias_value="-50.3250" extractable_value="50.3250" adverse_value="-50.3250" passive_da_buy_value="-50.3250" passive_da_sell_value="50.3250" />
+    <p ts="2026-11-14T08:00:00Z" action="-1" trailing_bias_value="5.7471" extractable_value="5.7471" adverse_value="-5.7471" passive_da_buy_value="-5.7471" passive_da_sell_value="5.7471" />
+    <p ts="2026-11-14T08:15:00Z" action="-1" trailing_bias_value="4.9976" extractable_value="4.9976" adverse_value="-4.9976" passive_da_buy_value="-4.9976" passive_da_sell_value="4.9976" />
+    <p ts="2026-11-14T08:30:00Z" action="-1" trailing_bias_value="45.0600" extractable_value="45.0600" adverse_value="-45.0600" passive_da_buy_value="-45.0600" passive_da_sell_value="45.0600" />
+    <p ts="2026-11-14T08:45:00Z" action="-1" trailing_bias_value="42.2125" extractable_value="42.2125" adverse_value="-42.2125" passive_da_buy_value="-42.2125" passive_da_sell_value="42.2125" />
+    <p ts="2026-11-14T09:00:00Z" action="-1" trailing_bias_value="43.3275" extractable_value="43.3275" adverse_value="-43.3275" passive_da_buy_value="-43.3275" passive_da_sell_value="43.3275" />
+    <p ts="2026-11-14T09:15:00Z" action="-1" trailing_bias_value="2.9584" extractable_value="2.9584" adverse_value="-2.9584" passive_da_buy_value="-2.9584" passive_da_sell_value="2.9584" />
+    <p ts="2026-11-14T09:30:00Z" action="-1" trailing_bias_value="40.8150" extractable_value="40.8150" adverse_value="-40.8150" passive_da_buy_value="-40.8150" passive_da_sell_value="40.8150" />
+    <p ts="2026-11-14T09:45:00Z" action="-1" trailing_bias_value="41.2100" extractable_value="41.2100" adverse_value="-41.2100" passive_da_buy_value="-41.2100" passive_da_sell_value="41.2100" />
+    <p ts="2026-11-14T10:00:00Z" action="-1" trailing_bias_value="39.6175" extractable_value="39.6175" adverse_value="-39.6175" passive_da_buy_value="-39.6175" passive_da_sell_value="39.6175" />
+    <p ts="2026-11-14T10:15:00Z" action="-1" trailing_bias_value="-2.6708" extractable_value="2.6708" adverse_value="-2.6708" passive_da_buy_value="2.6708" passive_da_sell_value="-2.6708" />
+    <p ts="2026-11-14T10:30:00Z" action="-1" trailing_bias_value="6.8141" extractable_value="6.8141" adverse_value="-6.8141" passive_da_buy_value="-6.8141" passive_da_sell_value="6.8141" />
+    <p ts="2026-11-14T10:45:00Z" action="-1" trailing_bias_value="7.2425" extractable_value="7.2425" adverse_value="-7.2425" passive_da_buy_value="-7.2425" passive_da_sell_value="7.2425" />
+    <p ts="2026-11-14T11:00:00Z" action="-1" trailing_bias_value="5.3587" extractable_value="5.3587" adverse_value="-5.3587" passive_da_buy_value="-5.3587" passive_da_sell_value="5.3587" />
+    <p ts="2026-11-14T11:15:00Z" action="-1" trailing_bias_value="6.2002" extractable_value="6.2002" adverse_value="-6.2002" passive_da_buy_value="-6.2002" passive_da_sell_value="6.2002" />
+    <p ts="2026-11-14T11:30:00Z" action="-1" trailing_bias_value="20.7494" extractable_value="20.7494" adverse_value="-20.7494" passive_da_buy_value="-20.7494" passive_da_sell_value="20.7494" />
+    <p ts="2026-11-14T11:45:00Z" action="-1" trailing_bias_value="2.9981" extractable_value="2.9981" adverse_value="-2.9981" passive_da_buy_value="-2.9981" passive_da_sell_value="2.9981" />
+    <p ts="2026-11-14T12:00:00Z" action="1" trailing_bias_value="-40.6125" extractable_value="40.6125" adverse_value="-40.6125" passive_da_buy_value="-40.6125" passive_da_sell_value="40.6125" />
+    <p ts="2026-11-14T12:15:00Z" action="1" trailing_bias_value="-40.8250" extractable_value="40.8250" adverse_value="-40.8250" passive_da_buy_value="-40.8250" passive_da_sell_value="40.8250" />
+    <p ts="2026-11-14T12:30:00Z" action="1" trailing_bias_value="-42.2775" extractable_value="42.2775" adverse_value="-42.2775" passive_da_buy_value="-42.2775" passive_da_sell_value="42.2775" />
+    <p ts="2026-11-14T12:45:00Z" action="1" trailing_bias_value="-8.4256" extractable_value="8.4256" adverse_value="-8.4256" passive_da_buy_value="-8.4256" passive_da_sell_value="8.4256" />
+    <p ts="2026-11-14T13:00:00Z" action="-1" trailing_bias_value="-2.9896" extractable_value="2.9896" adverse_value="-2.9896" passive_da_buy_value="2.9896" passive_da_sell_value="-2.9896" />
+    <p ts="2026-11-14T13:15:00Z" action="-1" trailing_bias_value="-8.3597" extractable_value="8.3597" adverse_value="-8.3597" passive_da_buy_value="8.3597" passive_da_sell_value="-8.3597" />
+    <p ts="2026-11-14T13:30:00Z" action="-1" trailing_bias_value="-3.2273" extractable_value="3.2273" adverse_value="-3.2273" passive_da_buy_value="3.2273" passive_da_sell_value="-3.2273" />
+    <p ts="2026-11-14T13:45:00Z" action="-1" trailing_bias_value="3.7694" extractable_value="3.7694" adverse_value="-3.7694" passive_da_buy_value="-3.7694" passive_da_sell_value="3.7694" />
+    <p ts="2026-11-14T14:00:00Z" action="1" trailing_bias_value="-47.1275" extractable_value="47.1275" adverse_value="-47.1275" passive_da_buy_value="-47.1275" passive_da_sell_value="47.1275" />
+    <p ts="2026-11-14T14:15:00Z" action="1" trailing_bias_value="6.0074" extractable_value="6.0074" adverse_value="-6.0074" passive_da_buy_value="6.0074" passive_da_sell_value="-6.0074" />
+    <p ts="2026-11-14T14:30:00Z" action="1" trailing_bias_value="1.7154" extractable_value="1.7154" adverse_value="-1.7154" passive_da_buy_value="1.7154" passive_da_sell_value="-1.7154" />
+    <p ts="2026-11-14T14:45:00Z" action="1" trailing_bias_value="-2.5045" extractable_value="2.5045" adverse_value="-2.5045" passive_da_buy_value="-2.5045" passive_da_sell_value="2.5045" />
+    <p ts="2026-11-14T15:00:00Z" action="-1" trailing_bias_value="-1.6585" extractable_value="1.6585" adverse_value="-1.6585" passive_da_buy_value="1.6585" passive_da_sell_value="-1.6585" />
+    <p ts="2026-11-14T15:15:00Z" action="-1" trailing_bias_value="-0.2853" extractable_value="0.2853" adverse_value="-0.2853" passive_da_buy_value="0.2853" passive_da_sell_value="-0.2853" />
+    <p ts="2026-11-14T15:30:00Z" action="-1" trailing_bias_value="1.0082" extractable_value="1.0082" adverse_value="-1.0082" passive_da_buy_value="-1.0082" passive_da_sell_value="1.0082" />
+    <p ts="2026-11-14T15:45:00Z" action="-1" trailing_bias_value="1.8427" extractable_value="1.8427" adverse_value="-1.8427" passive_da_buy_value="-1.8427" passive_da_sell_value="1.8427" />
+    <p ts="2026-11-14T16:00:00Z" action="-1" trailing_bias_value="1.7338" extractable_value="1.7338" adverse_value="-1.7338" passive_da_buy_value="-1.7338" passive_da_sell_value="1.7338" />
+    <p ts="2026-11-14T16:15:00Z" action="-1" trailing_bias_value="6.2263" extractable_value="6.2263" adverse_value="-6.2263" passive_da_buy_value="-6.2263" passive_da_sell_value="6.2263" />
+    <p ts="2026-11-14T16:30:00Z" action="-1" trailing_bias_value="5.9971" extractable_value="5.9971" adverse_value="-5.9971" passive_da_buy_value="-5.9971" passive_da_sell_value="5.9971" />
+    <p ts="2026-11-14T16:45:00Z" action="-1" trailing_bias_value="4.4811" extractable_value="4.4811" adverse_value="-4.4811" passive_da_buy_value="-4.4811" passive_da_sell_value="4.4811" />
+    <p ts="2026-11-14T17:00:00Z" action="1" trailing_bias_value="-8.3622" extractable_value="8.3622" adverse_value="-8.3622" passive_da_buy_value="-8.3622" passive_da_sell_value="8.3622" />
+    <p ts="2026-11-14T17:15:00Z" action="1" trailing_bias_value="-65.8000" extractable_value="65.8000" adverse_value="-65.8000" passive_da_buy_value="-65.8000" passive_da_sell_value="65.8000" />
+    <p ts="2026-11-14T17:30:00Z" action="1" trailing_bias_value="-19.6794" extractable_value="19.6794" adverse_value="-19.6794" passive_da_buy_value="-19.6794" passive_da_sell_value="19.6794" />
+    <p ts="2026-11-14T17:45:00Z" action="1" trailing_bias_value="-4.4373" extractable_value="4.4373" adverse_value="-4.4373" passive_da_buy_value="-4.4373" passive_da_sell_value="4.4373" />
+    <p ts="2026-11-14T18:00:00Z" action="1" trailing_bias_value="-5.5790" extractable_value="5.5790" adverse_value="-5.5790" passive_da_buy_value="-5.5790" passive_da_sell_value="5.5790" />
+    <p ts="2026-11-14T18:15:00Z" action="1" trailing_bias_value="-6.9086" extractable_value="6.9086" adverse_value="-6.9086" passive_da_buy_value="-6.9086" passive_da_sell_value="6.9086" />
+    <p ts="2026-11-14T18:30:00Z" action="1" trailing_bias_value="-6.3553" extractable_value="6.3553" adverse_value="-6.3553" passive_da_buy_value="-6.3553" passive_da_sell_value="6.3553" />
+    <p ts="2026-11-14T18:45:00Z" action="1" trailing_bias_value="-2.8301" extractable_value="2.8301" adverse_value="-2.8301" passive_da_buy_value="-2.8301" passive_da_sell_value="2.8301" />
+    <p ts="2026-11-14T19:00:00Z" action="-1" trailing_bias_value="4.6609" extractable_value="4.6609" adverse_value="-4.6609" passive_da_buy_value="-4.6609" passive_da_sell_value="4.6609" />
+    <p ts="2026-11-14T19:15:00Z" action="-1" trailing_bias_value="0.9725" extractable_value="0.9725" adverse_value="-0.9725" passive_da_buy_value="-0.9725" passive_da_sell_value="0.9725" />
+    <p ts="2026-11-14T19:30:00Z" action="-1" trailing_bias_value="-2.6135" extractable_value="2.6135" adverse_value="-2.6135" passive_da_buy_value="2.6135" passive_da_sell_value="-2.6135" />
+    <p ts="2026-11-14T19:45:00Z" action="-1" trailing_bias_value="8.5534" extractable_value="8.5534" adverse_value="-8.5534" passive_da_buy_value="-8.5534" passive_da_sell_value="8.5534" />
+    <p ts="2026-11-14T20:00:00Z" action="-1" trailing_bias_value="4.2242" extractable_value="4.2242" adverse_value="-4.2242" passive_da_buy_value="-4.2242" passive_da_sell_value="4.2242" />
+    <p ts="2026-11-14T20:15:00Z" action="-1" trailing_bias_value="7.3776" extractable_value="7.3776" adverse_value="-7.3776" passive_da_buy_value="-7.3776" passive_da_sell_value="7.3776" />
+    <p ts="2026-11-14T20:30:00Z" action="-1" trailing_bias_value="-0.6489" extractable_value="0.6489" adverse_value="-0.6489" passive_da_buy_value="0.6489" passive_da_sell_value="-0.6489" />
+    <p ts="2026-11-14T20:45:00Z" action="-1" trailing_bias_value="-0.7279" extractable_value="0.7279" adverse_value="-0.7279" passive_da_buy_value="0.7279" passive_da_sell_value="-0.7279" />
+    <p ts="2026-11-14T21:00:00Z" action="-1" trailing_bias_value="7.3693" extractable_value="7.3693" adverse_value="-7.3693" passive_da_buy_value="-7.3693" passive_da_sell_value="7.3693" />
+    <p ts="2026-11-14T21:15:00Z" action="-1" trailing_bias_value="3.1088" extractable_value="3.1088" adverse_value="-3.1088" passive_da_buy_value="-3.1088" passive_da_sell_value="3.1088" />
+    <p ts="2026-11-14T21:30:00Z" action="-1" trailing_bias_value="1.7580" extractable_value="1.7580" adverse_value="-1.7580" passive_da_buy_value="-1.7580" passive_da_sell_value="1.7580" />
+    <p ts="2026-11-14T21:45:00Z" action="-1" trailing_bias_value="-0.1770" extractable_value="0.1770" adverse_value="-0.1770" passive_da_buy_value="0.1770" passive_da_sell_value="-0.1770" />
+    <p ts="2026-11-14T22:00:00Z" action="-1" trailing_bias_value="52.4725" extractable_value="52.4725" adverse_value="-52.4725" passive_da_buy_value="-52.4725" passive_da_sell_value="52.4725" />
+    <p ts="2026-11-14T22:15:00Z" action="-1" trailing_bias_value="50.5250" extractable_value="50.5250" adverse_value="-50.5250" passive_da_buy_value="-50.5250" passive_da_sell_value="50.5250" />
+    <p ts="2026-11-14T22:30:00Z" action="-1" trailing_bias_value="12.4443" extractable_value="12.4443" adverse_value="-12.4443" passive_da_buy_value="-12.4443" passive_da_sell_value="12.4443" />
+    <p ts="2026-11-14T22:45:00Z" action="-1" trailing_bias_value="45.3025" extractable_value="45.3025" adverse_value="-45.3025" passive_da_buy_value="-45.3025" passive_da_sell_value="45.3025" />
+  </points>
+</tradinglab>
