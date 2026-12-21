@@ -1036,7 +1036,7 @@ def portfolio_forecasts_table(ctx, rel):
         rs = [ctx.portfolio_forecasts.get((zc, key)) for key, _ in STRATEGIES]
         days = sorted({r["delivery_day"] for r in rs if r})
         cells = "".join(f'<td class="n">{r["ptu_buy"]}</td><td class="n">{r["ptu_sell"]}</td>' if r
-                        else '<td colspan="2" class="muted">none</td>' for r in rs)
+                        else '<td class="n muted">&mdash;</td>' * 2 for r in rs)
         src = next((r["source_file"] for r in rs if r and r["source_file"]), "")
         file_cell = data_link(rel, src, "forecast") if src else '<span class="muted">forecast</span>'
         rows.append(f'<tr><th>{zone_link(rel, zc)}</th><td>{" / ".join(days) or "none"}</td>{cells}'
