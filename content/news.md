@@ -1,5 +1,12 @@
 # News
 
+## 2026-12-21
+
+versions: schema 7, methodology 4
+
+From today, I publish the files in schema 7. Every decision and score file now holds one block per strategy. In every zone this is the trailing-bias benchmark. In the ten Portfolio zones — RO, CH, EE, DE_LU, HR, SI, SE1, FI, LV and BE — two more strategies are added: a logistic regression that trades every quarter-hour, and one that may stay out of a quarter-hour (action 0). The regressions bid with price limits; a bid the auction does not fill earns zero.
+The first decisions in schema 7 are for delivery day 22 December; the first scores are for 20 December. Files published earlier stay in schema 6: I never rewrite a published file.
+Until 31 December the Portfolio runs as a test, counted from 12 December.
 
 ## 2026-11-02
 
