@@ -1024,6 +1024,12 @@ def portfolio_chart(ctx):
     for (key, label), col in zip(STRATEGIES, STRATEGY_COLOURS):
         pts = sorted((r["delivery_day"], float(r["value_cumulative"])) for r in ctx.portfolio_daily
                      if r["zone"] == "ALL" and r["strategy"] == key and r["value_cumulative"] != "")
+        if pts:
+            # value_cumulative is the total at the end of a day; the line starts at 0
+            # at the end of the day before start_day (a start point, not a computed value)
+            start = (date.fromisoformat(ctx.portfolio["start_day"]) - timedelta(days=1)).isoformat()
+            if pts[0][0] > start:
+                pts.insert(0, (start, 0.0))
         series.append((label, col, pts))
     return line_chart(series, "Running total, all Portfolio zones, by strategy")
 
