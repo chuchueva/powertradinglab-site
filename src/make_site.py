@@ -1031,14 +1031,23 @@ def portfolio_chart(ctx):
             if pts[0][0] > start:
                 pts.insert(0, (start, 0.0))
         series.append((label, col, pts))
-    return line_chart(series, "Running total, all Portfolio zones, by strategy")
+    return line_chart(series, "Running paper profit total, all Portfolio zones, by strategy")
 
 
 def portfolio_forecasts_table(ctx, rel):
     top = "".join(f'<th colspan="2" class="grp">{label.replace(", ", ",<br>")}</th>' for _, label in STRATEGIES)
     sub_ = '<th class="n">Buy</th><th class="n">Sell</th>' * len(STRATEGIES)
     rows = []
-    for zc in ctx.portfolio["zones"]:
+    groups = [(label, block) for _, label, members in PORTFOLIO_GROUPS
+              for block in [[zc for zc in ctx.portfolio["zones"] if zc in members]] if block]
+    grouped = {zc for _, block in groups for zc in block}
+    rest = [zc for zc in ctx.portfolio["zones"] if zc not in grouped]
+    order = [(label, zc) for label, block in groups for zc in block] + [(None, zc) for zc in rest]
+    current = None
+    for label, zc in order:
+        if label and label != current:
+            rows.append(f'<tr class="grp-head"><th colspan="{3 + 2 * len(STRATEGIES)}">{label}</th></tr>')
+            current = label
         rs = [ctx.portfolio_forecasts.get((zc, key)) for key, _ in STRATEGIES]
         days = sorted({r["delivery_day"] for r in rs if r})
         cells = "".join(f'<td class="n">{r["ptu_buy"]}</td><td class="n">{r["ptu_sell"]}</td>' if r
@@ -1060,52 +1069,66 @@ def portfolio_forecasts_table(ctx, rel):
             f'<tr>{sub_}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
 
 
+# Fixed by the owner (2026-12-23); not a parameter in index.json. The sums per group come
+# from the server as rows zone=extractable / zone=repeatable in portfolio-daily.csv.
+PORTFOLIO_GROUPS = [
+    ("extractable", "Extractable", ("RO", "CH", "EE", "DE_LU", "HR")),
+    ("repeatable", "Repeatable", ("SI", "SE1", "FI", "LV", "BE")),
+]
+
+
 def portfolio_zone_table(ctx, rel):
-    order = ctx.portfolio["zones"] + ["ALL"]
     last = {}
     for r in ctx.portfolio_daily:
         k = (r["zone"], r["strategy"])
         if r["value_cumulative"] != "" and (k not in last or r["delivery_day"] > last[k]["delivery_day"]):
             last[k] = r
-    head = "".join(f'<th class="n">{label}</th>' for _, label in STRATEGIES)
-    rows = []
-    for zc in order:
-        rs = [last.get((zc, key)) for key, _ in STRATEGIES]
+    n_cols = 2 + len(STRATEGIES)
+
+    def row(key, name, cls=""):
+        rs = [last.get((key, sk)) for sk, _ in STRATEGIES]
         days = sorted({r["delivery_day"] for r in rs if r})
         cells = "".join(monthly_value(r["value_cumulative"] if r else "") for r in rs)
-        name = "All zones" if zc == "ALL" else zone_link(rel, zc)
-        cls = ' class="total"' if zc == "ALL" else ""
-        rows.append(f'<tr{cls}><th>{name}</th><td>{" / ".join(days) or "none"}</td>{cells}</tr>')
-    short = sorted({(r["delivery_day"], r["zones"]) for r in ctx.portfolio_daily
-                    if r["zone"] == "ALL" and r["zones"] and int(r["zones"]) < len(ctx.portfolio["zones"])})
-    n = len(ctx.portfolio["zones"])
-    note = ""
-    if short:
-        note = ('<p class="note">Days with fewer zones in the sum: '
-                + ", ".join(f"{d} ({k} of {n})" for d, k in short) + '.</p>')
+        return f'<tr{cls}><th>{name}</th><td>{" / ".join(days) or "none"}</td>{cells}</tr>'
+
+    zones = ctx.portfolio["zones"]
+    rows, placed = [], set()
+    for key, label, members in PORTFOLIO_GROUPS:
+        block = [zc for zc in zones if zc in members]
+        if not block:
+            continue
+        rows.append(f'<tr class="grp-head"><th colspan="{n_cols}">{label}</th></tr>')
+        rows += [row(zc, zone_link(rel, zc)) for zc in block]
+        rows.append(row(key, f"{label}, total", ' class="subtotal"'))
+        placed.update(block)
+    rows += [row(zc, zone_link(rel, zc)) for zc in zones if zc not in placed]   # a zone outside both groups
+    rows.append(row("ALL", "All zones", ' class="total"'))
+
+    head = "".join(f'<th class="n">{label}</th>' for _, label in STRATEGIES)
     return (f'<div class="scroll"><table><caption>Running total since {esc(ctx.portfolio["start_day"])}, '
             f'{PORTFOLIO_UNIT}. {data_link(rel, "v1/portfolio-daily.csv", "File")}.</caption>'
             f'<thead><tr><th>Zone</th><th>Through</th>{head}</tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>{note}')
+            f'<tbody>{"".join(rows)}</tbody></table></div>')
 
 
 def page_portfolio(ctx):
     def body(rel):
         pf = ctx.portfolio
-        zones = " · ".join(zone_link(rel, zc) for zc in pf["zones"])
+        zones = "<br>".join(f'{label}: ' + " · ".join(zc for zc in pf["zones"] if zc in members)
+                            for _, label, members in PORTFOLIO_GROUPS)
         intro = md(content("portfolio.md"), rel)
-        return f"""<h1>Portfolio</h1>
+        return f"""<h1>Portfolio 2027–2029</h1>
 {f'<div class="intro">{intro}</div>' if intro else ''}
 <p class="version">Start day {esc(pf["start_day"])} · End day {esc(pf.get("end_day", ""))}</p>
-<p class="zones">Zones: {zones}</p>
-<h2>Running total, all zones</h2>
+<p class="zones">{zones}</p>
+<h2>Running paper profit total, all zones</h2>
 {portfolio_chart(ctx)}
 <h2>Next trading action</h2>
 {portfolio_forecasts_table(ctx, rel)}
 {md(content("portfolio-strategies.md"), rel)}
-<h2>Running total by zone</h2>
+<h2>Running paper profit total</h2>
 {portfolio_zone_table(ctx, rel)}"""
-    return layout(ctx, "portfolio/", "Portfolio", body)
+    return layout(ctx, "portfolio/", "Portfolio 2027–2029", body)
 
 
 def demote(text):
