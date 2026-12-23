@@ -70,7 +70,7 @@
     "end_day": "2029-12-31",
     "daily_columns": {
       "delivery_day": "The delivery day in the zone's own market time, ISO date.",
-      "zone": "Bidding zone code, or ALL: the sum over the Portfolio zones scored that day.",
+      "zone": "Bidding zone code; or ALL: the sum over the Portfolio zones scored that day; or a group name (extractable, repeatable): the sum over the zones of that group.",
       "strategy": "trailing_bias, logistic_regression_always_trades or logistic_regression_sens.",
       "model": "The model that issued the decisions; empty for trailing_bias and for ALL.",
       "value": "Profit of the strategy over the delivery day, EUR per MW of trading capacity. Bids with a price limit that the auction did not fill earn 0.",
@@ -84,6 +84,7 @@
     },
     "monthly_columns": {
       "month": "Calendar month of the delivery days, YYYY-MM.",
+      "zone": "Bidding zone code; or ALL, or a group name (extractable, repeatable): the sum over all Portfolio zones or over the zones of the group.",
       "status": "final once every day of the month has its as-final pass; open while the month is running.",
       "days_in_month": "Calendar days in the month.",
       "days_scored": "Delivery days with a row in portfolio-daily.csv.",
@@ -117,18 +118,18 @@
   "files": [
     {
       "name": "AL_forecasts-90d.csv",
-      "bytes": 9248,
-      "sha256": "b346b6c895ea0291e0f877bf446aa49f4fb3b9c707bfddc9b5c1cd3730d01a70"
+      "bytes": 9391,
+      "sha256": "c357f0b23bd1132e07a79615764d710772639a9c6e5bc9b74f13d73b2f45516f"
     },
     {
       "name": "AL_forecasts-latest.csv",
       "bytes": 303,
-      "sha256": "9166d4bb60faca8eb042b7568a94f9a3eb99f6bb47349c4bfe9c40786d09c405"
+      "sha256": "b78227a270514da44efa788c3c278c612524fcf9372c5893dda8c9ff2c5e2c17"
     },
     {
       "name": "AL_forecasts.csv",
-      "bytes": 9248,
-      "sha256": "b346b6c895ea0291e0f877bf446aa49f4fb3b9c707bfddc9b5c1cd3730d01a70"
+      "bytes": 9391,
+      "sha256": "c357f0b23bd1132e07a79615764d710772639a9c6e5bc9b74f13d73b2f45516f"
     },
     {
       "name": "AL_scores-90d.csv",
@@ -152,18 +153,18 @@
     },
     {
       "name": "AT_forecasts-90d.csv",
-      "bytes": 5603,
-      "sha256": "45f78e97e808803791d1c34728770e18c68626eb914e60a0cf799f5762d19bc7"
+      "bytes": 5746,
+      "sha256": "720fdc0a1cde749b85383487b6832bb0c992a8e8cb6828ef19cd28ffb1c46875"
     },
     {
       "name": "AT_forecasts-latest.csv",
-      "bytes": 304,
-      "sha256": "52f0e703c4ef0933fd387a344d17d4c67d4778fff9284abe0068b3ee387ff534"
+      "bytes": 303,
+      "sha256": "291a62b693a4906fd521bde214cee563d27918d5d86941fb6cdad254fc324531"
     },
     {
       "name": "AT_forecasts.csv",
-      "bytes": 5603,
-      "sha256": "45f78e97e808803791d1c34728770e18c68626eb914e60a0cf799f5762d19bc7"
+      "bytes": 5746,
+      "sha256": "720fdc0a1cde749b85383487b6832bb0c992a8e8cb6828ef19cd28ffb1c46875"
     },
     {
       "name": "AT_scores-90d.csv",
@@ -187,18 +188,18 @@
     },
     {
       "name": "BE_forecasts-90d.csv",
-      "bytes": 7752,
-      "sha256": "0db617e16220ec3d501d1e7c919a642d7525d19d8697290aa830481e1947f457"
+      "bytes": 8239,
+      "sha256": "a75db07eb19c6b83d540ac7a1be6f941862b468ab9b6b8efa27560410ea71193"
     },
     {
       "name": "BE_forecasts-latest.csv",
       "bytes": 647,
-      "sha256": "3d8fc05cd679b7a6076143bb2327e29d971cd61e152830eb651299cdfad70289"
+      "sha256": "e7fe650cab6cda3e4ca5253aaef8096cc7eca2ae9a9007d5d7bb7e22deeb8649"
     },
     {
       "name": "BE_forecasts.csv",
-      "bytes": 7752,
-      "sha256": "0db617e16220ec3d501d1e7c919a642d7525d19d8697290aa830481e1947f457"
+      "bytes": 8239,
+      "sha256": "a75db07eb19c6b83d540ac7a1be6f941862b468ab9b6b8efa27560410ea71193"
     },
     {
       "name": "BE_scores-90d.csv",
@@ -222,18 +223,18 @@
     },
     {
       "name": "CH_forecasts-90d.csv",
-      "bytes": 7790,
-      "sha256": "682aacf1c1e53cb9dbfbc390bcce6a8c3c00674f5e9238f8484745e319fee8a9"
+      "bytes": 8278,
+      "sha256": "84f57b26ad2e60805c796d3c75165bd19cb3d4e3fd16ae7fd63075d42fc41382"
     },
     {
       "name": "CH_forecasts-latest.csv",
       "bytes": 648,
-      "sha256": "2bbb8505c84abd32b7c22c8c43af22e05f969e86d106948fa252c1fdb57b23d0"
+      "sha256": "5e3aca403ca88d7edd3210b56a85d3916b568ef161330b86da87316ede39bde8"
     },
     {
       "name": "CH_forecasts.csv",
-      "bytes": 7790,
-      "sha256": "682aacf1c1e53cb9dbfbc390bcce6a8c3c00674f5e9238f8484745e319fee8a9"
+      "bytes": 8278,
+      "sha256": "84f57b26ad2e60805c796d3c75165bd19cb3d4e3fd16ae7fd63075d42fc41382"
     },
     {
       "name": "CH_scores-90d.csv",
@@ -257,18 +258,18 @@
     },
     {
       "name": "CZ_forecasts-90d.csv",
-      "bytes": 7062,
-      "sha256": "e93621783eb4d8f85b62bf73740eabe97a6f3d8aba2b6ea1bc65fe7d06a46c7d"
+      "bytes": 7236,
+      "sha256": "1061bd11ac2ea30380e806b5078c99d463b544db4f52946af891db25cf420759"
     },
     {
       "name": "CZ_forecasts-latest.csv",
-      "bytes": 304,
-      "sha256": "42d28a4ee30a37ddc303f67b0bef0bf95bdc82b8ffbb6411b7702b9a78652b3f"
+      "bytes": 334,
+      "sha256": "7e303c80fac9211c72892efe9028afd9e83ef68d1dbf4ac1cbb094d5f1785af5"
     },
     {
       "name": "CZ_forecasts.csv",
-      "bytes": 7062,
-      "sha256": "e93621783eb4d8f85b62bf73740eabe97a6f3d8aba2b6ea1bc65fe7d06a46c7d"
+      "bytes": 7236,
+      "sha256": "1061bd11ac2ea30380e806b5078c99d463b544db4f52946af891db25cf420759"
     },
     {
       "name": "CZ_scores-90d.csv",
@@ -292,18 +293,18 @@
     },
     {
       "name": "DE_LU_forecasts-90d.csv",
-      "bytes": 10215,
-      "sha256": "2282a14bb8ec04f881d58f0aca239b5369a6240f35dd3e2bc25b7e01a5755d1c"
+      "bytes": 10733,
+      "sha256": "2b50039196331d4262e3be56a000248fcc222f49fccc0df4aea19392e89d10c0"
     },
     {
       "name": "DE_LU_forecasts-latest.csv",
       "bytes": 678,
-      "sha256": "88455c023a88dca463cf47e4e039ae53856d90836095dc0b86ca31a0d17baa43"
+      "sha256": "27b2e0ccfd713907023fdd8858fbb7db83c8134e1b48e6aeb102dc63f3862e09"
     },
     {
       "name": "DE_LU_forecasts.csv",
-      "bytes": 10215,
-      "sha256": "2282a14bb8ec04f881d58f0aca239b5369a6240f35dd3e2bc25b7e01a5755d1c"
+      "bytes": 10733,
+      "sha256": "2b50039196331d4262e3be56a000248fcc222f49fccc0df4aea19392e89d10c0"
     },
     {
       "name": "DE_LU_scores-90d.csv",
@@ -327,18 +328,18 @@
     },
     {
       "name": "DK2_forecasts-90d.csv",
-      "bytes": 4568,
-      "sha256": "39943e7ca1287022e2d91d3d2086b2738729bdfe16b58210653161c594b13481"
+      "bytes": 4715,
+      "sha256": "137edcf55e1eeb5a2b196fc05db3f707f36470cc607e0a2a240c892a6020ed61"
     },
     {
       "name": "DK2_forecasts-latest.csv",
       "bytes": 307,
-      "sha256": "c676bf46e2fc0595a73d76ddc44a45fa32f73ce75e4d5193509e247313ccbe81"
+      "sha256": "cd6fd6de47f0887255369c48860205c82949ce96a6f242445d9431efa29ae582"
     },
     {
       "name": "DK2_forecasts.csv",
-      "bytes": 4568,
-      "sha256": "39943e7ca1287022e2d91d3d2086b2738729bdfe16b58210653161c594b13481"
+      "bytes": 4715,
+      "sha256": "137edcf55e1eeb5a2b196fc05db3f707f36470cc607e0a2a240c892a6020ed61"
     },
     {
       "name": "DK2_scores-90d.csv",
@@ -362,18 +363,18 @@
     },
     {
       "name": "EE_forecasts-90d.csv",
-      "bytes": 10319,
-      "sha256": "aee8e668df516be89fcbf1710b9d7e4bc39eed16ad22bc14dd2b78ceb393133a"
+      "bytes": 10807,
+      "sha256": "29a93a4fee8f786dc30663eeed82249add80030f5c547646d15572fc7d7f6bb5"
     },
     {
       "name": "EE_forecasts-latest.csv",
-      "bytes": 647,
-      "sha256": "171611b00cf42cf9b069cd21c1dee89cb6e9625605d91cd1d4b6bb405ef8dea9"
+      "bytes": 648,
+      "sha256": "118f436f0c4136cca71f2294b9809652b985c70830628602c75a092b1a5da63f"
     },
     {
       "name": "EE_forecasts.csv",
-      "bytes": 10319,
-      "sha256": "aee8e668df516be89fcbf1710b9d7e4bc39eed16ad22bc14dd2b78ceb393133a"
+      "bytes": 10807,
+      "sha256": "29a93a4fee8f786dc30663eeed82249add80030f5c547646d15572fc7d7f6bb5"
     },
     {
       "name": "EE_scores-90d.csv",
@@ -397,18 +398,18 @@
     },
     {
       "name": "FI_forecasts-90d.csv",
-      "bytes": 6193,
-      "sha256": "9df5af3e5ef94c4b5afcbc0b818a305e45dbd5904175eda5f9f1f08b6a811871"
+      "bytes": 6677,
+      "sha256": "18aba9ab827a1aa5e1c83f747f1b1f76431b72f990392c8f26a8af0c4c0e8f17"
     },
     {
       "name": "FI_forecasts-latest.csv",
-      "bytes": 646,
-      "sha256": "ee89ee48db939c61ea9402d976cc0184d3bcb3cc813306f091e7c9c0d21f077b"
+      "bytes": 644,
+      "sha256": "7de716ab884039296ecd3206196325b1dd2613f0ef480a5f4759ab1cf73c6116"
     },
     {
       "name": "FI_forecasts.csv",
-      "bytes": 6193,
-      "sha256": "9df5af3e5ef94c4b5afcbc0b818a305e45dbd5904175eda5f9f1f08b6a811871"
+      "bytes": 6677,
+      "sha256": "18aba9ab827a1aa5e1c83f747f1b1f76431b72f990392c8f26a8af0c4c0e8f17"
     },
     {
       "name": "FI_scores-90d.csv",
@@ -432,18 +433,18 @@
     },
     {
       "name": "FR_forecasts-90d.csv",
-      "bytes": 4532,
-      "sha256": "e410fd25444c05e2e2aa9df94d257da1d9d809741c1881bfd7400b1e2a1c6a39"
+      "bytes": 4676,
+      "sha256": "a069e7572b423101371b78269ef39997d321484bb0bcba40b1cf05720eab04da"
     },
     {
       "name": "FR_forecasts-latest.csv",
       "bytes": 304,
-      "sha256": "2bafab052034a16462ec5c2992050865334d349d628ba3df1a22814d0355f6a6"
+      "sha256": "b2e6852ce8f51616be0af27f46cf933806a861d4899bcce4d5efc1c0b0b53d9f"
     },
     {
       "name": "FR_forecasts.csv",
-      "bytes": 4532,
-      "sha256": "e410fd25444c05e2e2aa9df94d257da1d9d809741c1881bfd7400b1e2a1c6a39"
+      "bytes": 4676,
+      "sha256": "a069e7572b423101371b78269ef39997d321484bb0bcba40b1cf05720eab04da"
     },
     {
       "name": "FR_scores-90d.csv",
@@ -467,18 +468,18 @@
     },
     {
       "name": "HR_forecasts-90d.csv",
-      "bytes": 7700,
-      "sha256": "89e27c3d84ada06b06f119ca1e4a406bad321b73f5ee01d5890007b1e087d069"
+      "bytes": 8187,
+      "sha256": "75113787dc164d43875554acff963d2ea367eb058095da3c8877098417af041a"
     },
     {
       "name": "HR_forecasts-latest.csv",
-      "bytes": 735,
-      "sha256": "53bf4b1d2798d716bcf4a62e9b7a268a67c05487da7c7c61798ec1a20834b36e"
+      "bytes": 647,
+      "sha256": "2279594e0d519cc7ea94d324275787e723e5f6567bb5e844757650c56308d65a"
     },
     {
       "name": "HR_forecasts.csv",
-      "bytes": 7700,
-      "sha256": "89e27c3d84ada06b06f119ca1e4a406bad321b73f5ee01d5890007b1e087d069"
+      "bytes": 8187,
+      "sha256": "75113787dc164d43875554acff963d2ea367eb058095da3c8877098417af041a"
     },
     {
       "name": "HR_scores-90d.csv",
@@ -502,18 +503,18 @@
     },
     {
       "name": "HU_forecasts-90d.csv",
-      "bytes": 5568,
-      "sha256": "55d3065b95fc3b77747b0c7785eab5825a34107f36a30377639f78b3dd565497"
+      "bytes": 5712,
+      "sha256": "79837be3c7cba941721a74175451963bdfe8e3426d08636dc9bc05371e4adbc9"
     },
     {
       "name": "HU_forecasts-latest.csv",
-      "bytes": 333,
-      "sha256": "c8d71eb0d96efa1dc7e04173f699c30013d7227b5abfb4d0c7c7e0a65c940c09"
+      "bytes": 304,
+      "sha256": "b5182ac9e57153daab0be9d12a9f64c14deda052d32ccf7c54458dd9c36fd2aa"
     },
     {
       "name": "HU_forecasts.csv",
-      "bytes": 5568,
-      "sha256": "55d3065b95fc3b77747b0c7785eab5825a34107f36a30377639f78b3dd565497"
+      "bytes": 5712,
+      "sha256": "79837be3c7cba941721a74175451963bdfe8e3426d08636dc9bc05371e4adbc9"
     },
     {
       "name": "HU_scores-90d.csv",
@@ -537,18 +538,18 @@
     },
     {
       "name": "LV_forecasts-90d.csv",
-      "bytes": 5179,
-      "sha256": "61e76105095202ecec3814c1e2e8793c75fbf8d14634d137ab6cf71d8a236b41"
+      "bytes": 5663,
+      "sha256": "8cfe1a0cf2382e8f372e18193a9ea4ccaf7c9352bc1264d4a48c5c99aae858d7"
     },
     {
       "name": "LV_forecasts-latest.csv",
       "bytes": 644,
-      "sha256": "3828b310370392bbe20115766a7ce4a0375b7aa61bcf8c0aeb6f18c9a3ab8f27"
+      "sha256": "d2af3128c85ae2edfce9218554036f4ebb33ec45a00102b683b16661ee0421aa"
     },
     {
       "name": "LV_forecasts.csv",
-      "bytes": 5179,
-      "sha256": "61e76105095202ecec3814c1e2e8793c75fbf8d14634d137ab6cf71d8a236b41"
+      "bytes": 5663,
+      "sha256": "8cfe1a0cf2382e8f372e18193a9ea4ccaf7c9352bc1264d4a48c5c99aae858d7"
     },
     {
       "name": "LV_scores-90d.csv",
@@ -572,18 +573,18 @@
     },
     {
       "name": "NL_forecasts-90d.csv",
-      "bytes": 13363,
-      "sha256": "d70594b0aa228006a261e3eae1f971df2282ace398cf45e9106652c0521a8a4e"
+      "bytes": 13364,
+      "sha256": "8b5d3dc61ceafd5f4362fa731b294b7550eba336e6263760837b8a8de8b8de0a"
     },
     {
       "name": "NL_forecasts-latest.csv",
-      "bytes": 333,
-      "sha256": "ce074f3e1cedd10c3ec5ced37784ae1fa72a4d0c65797484ef49a2385dc36da1"
+      "bytes": 304,
+      "sha256": "e535bded4e2700e080b82c7a2033ce972f050733be4d4c0b9bbf63071cae79d9"
     },
     {
       "name": "NL_forecasts.csv",
-      "bytes": 14543,
-      "sha256": "4fb09e5ffc2e2e6ab1d4ba2fced09dc1f082cca21e06a8a2cca46fa9c3b3fd2e"
+      "bytes": 14687,
+      "sha256": "8b232a881a0c886caf1f1a7ec1c85902932ceae0e518efb89614a2b94a3823f6"
     },
     {
       "name": "NL_scores-90d.csv",
@@ -607,18 +608,18 @@
     },
     {
       "name": "NO5_forecasts-90d.csv",
-      "bytes": 7260,
-      "sha256": "63a6f5ddac0a8bca0491073d606df540346709892dc1bfe5385ffa778253fede"
+      "bytes": 7406,
+      "sha256": "835b1a03e31b349a1da7e63b8d1c2acb9c8b9fd6e09ee951bf19a32b3c2f2177"
     },
     {
       "name": "NO5_forecasts-latest.csv",
       "bytes": 306,
-      "sha256": "c3974d1b66698b9086307cf19f2d107c9703799ce8aa6c1142f626b46659d144"
+      "sha256": "cc25e924f2a632ea54eb726216a56cc562c3a771bfed29e28a92af16b5c81d73"
     },
     {
       "name": "NO5_forecasts.csv",
-      "bytes": 7260,
-      "sha256": "63a6f5ddac0a8bca0491073d606df540346709892dc1bfe5385ffa778253fede"
+      "bytes": 7406,
+      "sha256": "835b1a03e31b349a1da7e63b8d1c2acb9c8b9fd6e09ee951bf19a32b3c2f2177"
     },
     {
       "name": "NO5_scores-90d.csv",
@@ -642,18 +643,18 @@
     },
     {
       "name": "PL_forecasts-90d.csv",
-      "bytes": 4532,
-      "sha256": "a96b4de2e41201a09b7f7aad4514b5b80873552ba7c6b5b75bb2f61ff767f450"
+      "bytes": 4676,
+      "sha256": "b639da1722b015a75e15f48ea3f980bdaabd5d002b164d6258dcf4f82c2f975d"
     },
     {
       "name": "PL_forecasts-latest.csv",
-      "bytes": 333,
-      "sha256": "054dac44ed9005c65de387a0f4f84cecf9f0092211890fe588b89f3547d12fc6"
+      "bytes": 304,
+      "sha256": "16742e225fbe8d2407120a62d081a2865a4a51015e1cdfcfa97e2eaff66407e2"
     },
     {
       "name": "PL_forecasts.csv",
-      "bytes": 4532,
-      "sha256": "a96b4de2e41201a09b7f7aad4514b5b80873552ba7c6b5b75bb2f61ff767f450"
+      "bytes": 4676,
+      "sha256": "b639da1722b015a75e15f48ea3f980bdaabd5d002b164d6258dcf4f82c2f975d"
     },
     {
       "name": "PL_scores-90d.csv",
@@ -677,18 +678,18 @@
     },
     {
       "name": "RO_forecasts-90d.csv",
-      "bytes": 14157,
-      "sha256": "c61afaf537e56481d1e8700e80e324a3e0d3560669c2d615066e58ef9230a879"
+      "bytes": 14731,
+      "sha256": "45bbff177db4d558903bb343e3f228c711b89ba123743f351987eb1c5a1800a2"
     },
     {
       "name": "RO_forecasts-latest.csv",
-      "bytes": 774,
-      "sha256": "aa9deaeb6956dec000b66e35c1377a9970b236fc692e3e619e9f830f6480d9c7"
+      "bytes": 734,
+      "sha256": "9f0e327bf5e0b56e543ce2acfc8c82936dc2e49f8ef79b52496054b9e582d1a0"
     },
     {
       "name": "RO_forecasts.csv",
-      "bytes": 14157,
-      "sha256": "c61afaf537e56481d1e8700e80e324a3e0d3560669c2d615066e58ef9230a879"
+      "bytes": 14731,
+      "sha256": "45bbff177db4d558903bb343e3f228c711b89ba123743f351987eb1c5a1800a2"
     },
     {
       "name": "RO_scores-90d.csv",
@@ -712,18 +713,18 @@
     },
     {
       "name": "RS_forecasts-90d.csv",
-      "bytes": 5339,
-      "sha256": "2b06218adcdad0aeacde0137a2bfb98325dea4fa7d1a6f5dfac01e67089f5262"
+      "bytes": 5483,
+      "sha256": "dcd155de1abf828acc4f46efb239f530ad54b05141916a553a76eaa1a2a537dc"
     },
     {
       "name": "RS_forecasts-latest.csv",
-      "bytes": 303,
-      "sha256": "7162f3f99cffcffd9d87a9df491731debddd5bfed71c565423876ca2c30f1a18"
+      "bytes": 304,
+      "sha256": "c490d78d67873cb5add8e31772841eca8262147110e925e86c81145f14b9d670"
     },
     {
       "name": "RS_forecasts.csv",
-      "bytes": 5339,
-      "sha256": "2b06218adcdad0aeacde0137a2bfb98325dea4fa7d1a6f5dfac01e67089f5262"
+      "bytes": 5483,
+      "sha256": "dcd155de1abf828acc4f46efb239f530ad54b05141916a553a76eaa1a2a537dc"
     },
     {
       "name": "RS_scores-90d.csv",
@@ -747,18 +748,18 @@
     },
     {
       "name": "SE1_forecasts-90d.csv",
-      "bytes": 9956,
-      "sha256": "ff489124a8f77594d9315d8e09d789871427b6c9662d6ff5cdd9ff56514289b6"
+      "bytes": 10451,
+      "sha256": "89b5836aff833cf6f977aa2cdf64bb0a73b55dc0b83961704a688121b9c823d6"
     },
     {
       "name": "SE1_forecasts-latest.csv",
-      "bytes": 658,
-      "sha256": "f0183f61f97927e925b87d2d6878453412c99a68e39c31c812a64dbcc6337ad1"
+      "bytes": 655,
+      "sha256": "e1bc47cb0925ff0ca2ff7b30b47093d8be6320510ba797db604e372051cef7c5"
     },
     {
       "name": "SE1_forecasts.csv",
-      "bytes": 9956,
-      "sha256": "ff489124a8f77594d9315d8e09d789871427b6c9662d6ff5cdd9ff56514289b6"
+      "bytes": 10451,
+      "sha256": "89b5836aff833cf6f977aa2cdf64bb0a73b55dc0b83961704a688121b9c823d6"
     },
     {
       "name": "SE1_scores-90d.csv",
@@ -782,18 +783,18 @@
     },
     {
       "name": "SI_forecasts-90d.csv",
-      "bytes": 9608,
-      "sha256": "739d9850caa65a6b271a52f487f1ce54995ce03118efd094fffd3051a4fe1844"
+      "bytes": 10092,
+      "sha256": "0e5677f44bcb8e71fcfa1f82a7bfb123116151c40b8056ec7deb2e63c484cf3c"
     },
     {
       "name": "SI_forecasts-latest.csv",
       "bytes": 644,
-      "sha256": "0f7772662e02ae856d145577ec097b28d0269454a83905fcfd0953de84110673"
+      "sha256": "f303b0f969c28e374f02987b5c5f109244ec42dea1002b16d77283b0d18ec8cb"
     },
     {
       "name": "SI_forecasts.csv",
-      "bytes": 9608,
-      "sha256": "739d9850caa65a6b271a52f487f1ce54995ce03118efd094fffd3051a4fe1844"
+      "bytes": 10092,
+      "sha256": "0e5677f44bcb8e71fcfa1f82a7bfb123116151c40b8056ec7deb2e63c484cf3c"
     },
     {
       "name": "SI_scores-90d.csv",
@@ -817,18 +818,18 @@
     },
     {
       "name": "forecasts-latest.csv",
-      "bytes": 6811,
-      "sha256": "fe2d9c7e4a9140ac28fbdd0ea578fb456ed336cb79765e3d9b54f7196191ea43"
+      "bytes": 6622,
+      "sha256": "e49581a2c2e0b10c31d1895d4db489172238997b61a325fe7d9340b2419f0fd1"
     },
     {
       "name": "portfolio-daily.csv",
-      "bytes": 50168,
-      "sha256": "55242d147bf83038117b0f9d797800ac5ff8a7ee0c49e314b7d5c9f071d1a188"
+      "bytes": 56712,
+      "sha256": "f18b893dc9886506634a1d6e64ef192f9ad1a0388c5769a7e9e170903e437d94"
     },
     {
       "name": "portfolio-monthly.csv",
-      "bytes": 3365,
-      "sha256": "d900adae3f990294ce6ab30f11270422b204f24316aa60349a748d59db208143"
+      "bytes": 3964,
+      "sha256": "65a02f24f34028ab80b4af602d68c8924aa8d4d443ab37d5a9b41e9edcb4cbaa"
     },
     {
       "name": "scores-latest.csv",
