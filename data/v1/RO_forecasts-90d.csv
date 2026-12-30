@@ -1,5 +1,4 @@
 zone,delivery_day,strategy,model,knownby_ts,ptu,ptu_buy,ptu_sell,ptu_zero,ptu_no_action,data_through,skip_reason,schema_version,methodology_version,source_file
-RO,2026-10-02,trailing_bias,,2026-10-01T09:40:22Z,96,36,60,0,0,2026-09-30T23:00:00Z,,6,3,ro/2026/10/forecast_RO_2026-10-02_20261001T094022Z.xml
 RO,2026-10-03,trailing_bias,,2026-10-02T09:40:30Z,96,40,56,0,0,2026-10-01T23:00:00Z,,6,3,ro/2026/10/forecast_RO_2026-10-03_20261002T094030Z.xml
 RO,2026-10-04,trailing_bias,,2026-10-03T09:40:23Z,96,16,80,0,0,2026-10-03T09:00:00Z,,6,3,ro/2026/10/forecast_RO_2026-10-04_20261003T094023Z.xml
 RO,2026-10-05,trailing_bias,,2026-10-04T09:40:14Z,96,4,76,0,16,2026-10-03T18:00:00Z,hour_incomplete:2026-10-03:IM,6,3,ro/2026/10/forecast_RO_2026-10-05_20261004T094014Z.xml
@@ -90,12 +89,12 @@ RO,2026-12-24,logistic_regression_sens,logreg_RO_v1,2026-12-23T10:51:10Z,96,9,25
 RO,2026-12-25,trailing_bias,,2026-12-24T10:50:19Z,96,52,40,0,4,2026-12-24T09:00:00Z,hour_incomplete:2026-12-22:IM,7,4,ro/2026/12/forecast_RO_2026-12-25_20261224T105019Z.xml
 RO,2026-12-25,logistic_regression_always_trades,logreg_RO_v1,2026-12-24T10:50:19Z,96,16,78,0,2,2026-12-24T09:00:00Z,hour_incomplete:2026-12-22:IM,7,4,ro/2026/12/forecast_RO_2026-12-25_20261224T105019Z.xml
 RO,2026-12-25,logistic_regression_sens,logreg_RO_v1,2026-12-24T10:50:19Z,96,3,24,67,2,2026-12-24T09:00:00Z,hour_incomplete:2026-12-22:IM,7,4,ro/2026/12/forecast_RO_2026-12-25_20261224T105019Z.xml
-RO,2026-12-26,logistic_regression_sens,logreg_RO_v1,2026-12-25T10:49:13Z,96,90,0,3,3,2026-12-25T09:00:00Z,"hour_incomplete:2026-12-22,2026-12-24:IM",7,4,ro/2026/12/forecast_RO_2026-12-26_20261225T104913Z.xml
-RO,2026-12-26,logistic_regression_always_trades,logreg_RO_v1,2026-12-25T10:49:13Z,96,93,0,0,3,2026-12-25T09:00:00Z,"hour_incomplete:2026-12-22,2026-12-24:IM",7,4,ro/2026/12/forecast_RO_2026-12-26_20261225T104913Z.xml
 RO,2026-12-26,trailing_bias,,2026-12-25T10:49:13Z,96,44,44,0,8,2026-12-25T09:00:00Z,"hour_incomplete:2026-12-22,2026-12-24:IM",7,4,ro/2026/12/forecast_RO_2026-12-26_20261225T104913Z.xml
+RO,2026-12-26,logistic_regression_always_trades,logreg_RO_v1,2026-12-25T10:49:13Z,96,93,0,0,3,2026-12-25T09:00:00Z,"hour_incomplete:2026-12-22,2026-12-24:IM",7,4,ro/2026/12/forecast_RO_2026-12-26_20261225T104913Z.xml
+RO,2026-12-26,logistic_regression_sens,logreg_RO_v1,2026-12-25T10:49:13Z,96,90,0,3,3,2026-12-25T09:00:00Z,"hour_incomplete:2026-12-22,2026-12-24:IM",7,4,ro/2026/12/forecast_RO_2026-12-26_20261225T104913Z.xml
+RO,2026-12-27,logistic_regression_sens,logreg_RO_v1,2026-12-26T10:49:19Z,96,93,0,2,1,2026-12-26T09:00:00Z,hour_incomplete:2026-12-24:IM,7,4,ro/2026/12/forecast_RO_2026-12-27_20261226T104919Z.xml
 RO,2026-12-27,trailing_bias,,2026-12-26T10:49:19Z,96,36,56,0,4,2026-12-26T09:00:00Z,hour_incomplete:2026-12-24:IM,7,4,ro/2026/12/forecast_RO_2026-12-27_20261226T104919Z.xml
 RO,2026-12-27,logistic_regression_always_trades,logreg_RO_v1,2026-12-26T10:49:19Z,96,95,0,0,1,2026-12-26T09:00:00Z,hour_incomplete:2026-12-24:IM,7,4,ro/2026/12/forecast_RO_2026-12-27_20261226T104919Z.xml
-RO,2026-12-27,logistic_regression_sens,logreg_RO_v1,2026-12-26T10:49:19Z,96,93,0,2,1,2026-12-26T09:00:00Z,hour_incomplete:2026-12-24:IM,7,4,ro/2026/12/forecast_RO_2026-12-27_20261226T104919Z.xml
 RO,2026-12-28,trailing_bias,,2026-12-27T10:50:17Z,96,48,44,0,4,2026-12-27T09:00:00Z,hour_incomplete:2026-12-24:IM,7,4,ro/2026/12/forecast_RO_2026-12-28_20261227T105017Z.xml
 RO,2026-12-28,logistic_regression_always_trades,logreg_RO_v1,2026-12-27T10:50:17Z,96,9,86,0,1,2026-12-27T09:00:00Z,hour_incomplete:2026-12-24:IM,7,4,ro/2026/12/forecast_RO_2026-12-28_20261227T105017Z.xml
 RO,2026-12-28,logistic_regression_sens,logreg_RO_v1,2026-12-27T10:50:17Z,96,1,46,48,1,2026-12-27T09:00:00Z,hour_incomplete:2026-12-24:IM,7,4,ro/2026/12/forecast_RO_2026-12-28_20261227T105017Z.xml
@@ -105,3 +104,6 @@ RO,2026-12-29,logistic_regression_sens,logreg_RO_v1,2026-12-28T10:49:17Z,96,0,66
 RO,2026-12-30,trailing_bias,,2026-12-29T10:49:47Z,96,72,20,0,4,2026-12-29T09:00:00Z,hour_incomplete:2026-12-28:IM,7,4,ro/2026/12/forecast_RO_2026-12-30_20261229T104947Z.xml
 RO,2026-12-30,logistic_regression_always_trades,logreg_RO_v1,2026-12-29T10:49:47Z,96,6,88,0,2,2026-12-29T09:00:00Z,hour_incomplete:2026-12-28:IM,7,4,ro/2026/12/forecast_RO_2026-12-30_20261229T104947Z.xml
 RO,2026-12-30,logistic_regression_sens,logreg_RO_v1,2026-12-29T10:49:47Z,96,0,41,53,2,2026-12-29T09:00:00Z,hour_incomplete:2026-12-28:IM,7,4,ro/2026/12/forecast_RO_2026-12-30_20261229T104947Z.xml
+RO,2026-12-31,logistic_regression_always_trades,logreg_RO_v1,2026-12-30T10:49:08Z,96,11,85,0,0,2026-12-30T09:00:00Z,,7,4,ro/2026/12/forecast_RO_2026-12-31_20261230T104908Z.xml
+RO,2026-12-31,trailing_bias,,2026-12-30T10:49:08Z,96,52,44,0,0,2026-12-30T09:00:00Z,,7,4,ro/2026/12/forecast_RO_2026-12-31_20261230T104908Z.xml
+RO,2026-12-31,logistic_regression_sens,logreg_RO_v1,2026-12-30T10:49:08Z,96,0,29,67,0,2026-12-30T09:00:00Z,,7,4,ro/2026/12/forecast_RO_2026-12-31_20261230T104908Z.xml
