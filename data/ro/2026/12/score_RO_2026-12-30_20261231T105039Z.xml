@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tradinglab kind="score" area="RO" delivery_day="2026-12-30">
+  <knownby_ts>2026-12-31T10:50:39Z</knownby_ts>
+  <calc_iteration>1</calc_iteration>
+  <version schema="7" methodology="4" />
+  <parameters n_days_trailing_bias_default="3" final_day_of_month="20" run_time_utc="10:40" causality="as_of" />
+  <publisher name="PowerTradingLab" url="https://powertradinglab.org" />
+  <unit>EUR per 1 MW of trading quantity</unit>
+  <action_codes>+1 = buy on the day-ahead auction and settle in imbalance; -1 = sell; 0 = the strategy decided not to trade this quarter-hour. The attribute is absent when no action was issued.</action_codes>
+  <attribution>Derived from data published on the ENTSO-E Transparency Platform (transparency.entsoe.eu). Imbalance prices (A85) are reused under CC-BY 4.0. Day-ahead prices (A44) belong to the respective power exchanges and are NOT republished here — this file contains only values derived from them.</attribution>
+  <notice>This file reports a measurement of market conditions, not a trading recommendation and not investment advice.</notice>
+  <market_totals extractable_value="2242.0165" adverse_value="-2242.0165" passive_da_buy_value="775.4302" passive_da_sell_value="-775.4302" />
+  <market count="96">
+    <p ts="2026-12-29T22:00:00Z" extractable_value="38.8249" adverse_value="-38.8249" passive_da_buy_value="-38.8249" passive_da_sell_value="38.8249" />
+    <p ts="2026-12-29T22:15:00Z" extractable_value="29.8070" adverse_value="-29.8070" passive_da_buy_value="-29.8070" passive_da_sell_value="29.8070" />
+    <p ts="2026-12-29T22:30:00Z" extractable_value="16.6429" adverse_value="-16.6429" passive_da_buy_value="-16.6429" passive_da_sell_value="16.6429" />
+    <p ts="2026-12-29T22:45:00Z" extractable_value="9.7511" adverse_value="-9.7511" passive_da_buy_value="-9.7511" passive_da_sell_value="9.7511" />
+    <p ts="2026-12-29T23:00:00Z" extractable_value="31.2538" adverse_value="-31.2538" passive_da_buy_value="-31.2538" passive_da_sell_value="31.2538" />
+    <p ts="2026-12-29T23:15:00Z" extractable_value="31.3013" adverse_value="-31.3013" passive_da_buy_value="-31.3013" passive_da_sell_value="31.3013" />
+    <p ts="2026-12-29T23:30:00Z" extractable_value="28.5367" adverse_value="-28.5367" passive_da_buy_value="-28.5367" passive_da_sell_value="28.5367" />
+    <p ts="2026-12-29T23:45:00Z" extractable_value="26.6570" adverse_value="-26.6570" passive_da_buy_value="-26.6570" passive_da_sell_value="26.6570" />
+    <p ts="2026-12-30T00:00:00Z" extractable_value="29.4688" adverse_value="-29.4688" passive_da_buy_value="-29.4688" passive_da_sell_value="29.4688" />
+    <p ts="2026-12-30T00:15:00Z" extractable_value="27.6194" adverse_value="-27.6194" passive_da_buy_value="-27.6194" passive_da_sell_value="27.6194" />
+    <p ts="2026-12-30T00:30:00Z" extractable_value="25.5373" adverse_value="-25.5373" passive_da_buy_value="-25.5373" passive_da_sell_value="25.5373" />
+    <p ts="2026-12-30T00:45:00Z" extractable_value="26.0779" adverse_value="-26.0779" passive_da_buy_value="-26.0779" passive_da_sell_value="26.0779" />
+    <p ts="2026-12-30T01:00:00Z" extractable_value="24.8273" adverse_value="-24.8273" passive_da_buy_value="-24.8273" passive_da_sell_value="24.8273" />
+    <p ts="2026-12-30T01:15:00Z" extractable_value="25.1277" adverse_value="-25.1277" passive_da_buy_value="-25.1277" passive_da_sell_value="25.1277" />
+    <p ts="2026-12-30T01:30:00Z" extractable_value="28.7466" adverse_value="-28.7466" passive_da_buy_value="-28.7466" passive_da_sell_value="28.7466" />
+    <p ts="2026-12-30T01:45:00Z" extractable_value="26.0878" adverse_value="-26.0878" passive_da_buy_value="-26.0878" passive_da_sell_value="26.0878" />
+    <p ts="2026-12-30T02:00:00Z" extractable_value="25.0538" adverse_value="-25.0538" passive_da_buy_value="-25.0538" passive_da_sell_value="25.0538" />
+    <p ts="2026-12-30T02:15:00Z" extractable_value="26.0603" adverse_value="-26.0603" passive_da_buy_value="-26.0603" passive_da_sell_value="26.0603" />
+    <p ts="2026-12-30T02:30:00Z" extractable_value="14.3847" adverse_value="-14.3847" passive_da_buy_value="-14.3847" passive_da_sell_value="14.3847" />
+    <p ts="2026-12-30T02:45:00Z" extractable_value="25.5780" adverse_value="-25.5780" passive_da_buy_value="-25.5780" passive_da_sell_value="25.5780" />
+    <p ts="2026-12-30T03:00:00Z" extractable_value="23.9806" adverse_value="-23.9806" passive_da_buy_value="-23.9806" passive_da_sell_value="23.9806" />
+    <p ts="2026-12-30T03:15:00Z" extractable_value="14.2617" adverse_value="-14.2617" passive_da_buy_value="-14.2617" passive_da_sell_value="14.2617" />
+    <p ts="2026-12-30T03:30:00Z" extractable_value="8.5991" adverse_value="-8.5991" passive_da_buy_value="8.5991" passive_da_sell_value="-8.5991" />
+    <p ts="2026-12-30T03:45:00Z" extractable_value="5.8790" adverse_value="-5.8790" passive_da_buy_value="5.8790" passive_da_sell_value="-5.8790" />
+    <p ts="2026-12-30T04:00:00Z" extractable_value="1.1362" adverse_value="-1.1362" passive_da_buy_value="1.1362" passive_da_sell_value="-1.1362" />
+    <p ts="2026-12-30T04:15:00Z" extractable_value="0.2654" adverse_value="-0.2654" passive_da_buy_value="0.2654" passive_da_sell_value="-0.2654" />
+    <p ts="2026-12-30T04:30:00Z" extractable_value="0.1092" adverse_value="-0.1092" passive_da_buy_value="0.1092" passive_da_sell_value="-0.1092" />
+    <p ts="2026-12-30T04:45:00Z" extractable_value="30.5463" adverse_value="-30.5463" passive_da_buy_value="-30.5463" passive_da_sell_value="30.5463" />
+    <p ts="2026-12-30T05:00:00Z" extractable_value="24.5893" adverse_value="-24.5893" passive_da_buy_value="-24.5893" passive_da_sell_value="24.5893" />
+    <p ts="2026-12-30T05:15:00Z" extractable_value="10.4467" adverse_value="-10.4467" passive_da_buy_value="10.4467" passive_da_sell_value="-10.4467" />
+    <p ts="2026-12-30T05:30:00Z" extractable_value="20.2570" adverse_value="-20.2570" passive_da_buy_value="20.2570" passive_da_sell_value="-20.2570" />
+    <p ts="2026-12-30T05:45:00Z" extractable_value="47.3825" adverse_value="-47.3825" passive_da_buy_value="47.3825" passive_da_sell_value="-47.3825" />
+    <p ts="2026-12-30T06:00:00Z" extractable_value="6.8700" adverse_value="-6.8700" passive_da_buy_value="6.8700" passive_da_sell_value="-6.8700" />
+    <p ts="2026-12-30T06:15:00Z" extractable_value="20.1204" adverse_value="-20.1204" passive_da_buy_value="20.1204" passive_da_sell_value="-20.1204" />
+    <p ts="2026-12-30T06:30:00Z" extractable_value="23.5173" adverse_value="-23.5173" passive_da_buy_value="23.5173" passive_da_sell_value="-23.5173" />
+    <p ts="2026-12-30T06:45:00Z" extractable_value="30.3585" adverse_value="-30.3585" passive_da_buy_value="30.3585" passive_da_sell_value="-30.3585" />
+    <p ts="2026-12-30T07:00:00Z" extractable_value="25.6540" adverse_value="-25.6540" passive_da_buy_value="25.6540" passive_da_sell_value="-25.6540" />
+    <p ts="2026-12-30T07:15:00Z" extractable_value="26.5836" adverse_value="-26.5836" passive_da_buy_value="26.5836" passive_da_sell_value="-26.5836" />
+    <p ts="2026-12-30T07:30:00Z" extractable_value="5.8769" adverse_value="-5.8769" passive_da_buy_value="-5.8769" passive_da_sell_value="5.8769" />
+    <p ts="2026-12-30T07:45:00Z" extractable_value="18.5539" adverse_value="-18.5539" passive_da_buy_value="-18.5539" passive_da_sell_value="18.5539" />
+    <p ts="2026-12-30T08:00:00Z" extractable_value="21.5660" adverse_value="-21.5660" passive_da_buy_value="-21.5660" passive_da_sell_value="21.5660" />
+    <p ts="2026-12-30T08:15:00Z" extractable_value="23.3548" adverse_value="-23.3548" passive_da_buy_value="23.3548" passive_da_sell_value="-23.3548" />
+    <p ts="2026-12-30T08:30:00Z" extractable_value="21.6420" adverse_value="-21.6420" passive_da_buy_value="21.6420" passive_da_sell_value="-21.6420" />
+    <p ts="2026-12-30T08:45:00Z" extractable_value="23.9601" adverse_value="-23.9601" passive_da_buy_value="-23.9601" passive_da_sell_value="23.9601" />
+    <p ts="2026-12-30T09:00:00Z" extractable_value="24.2276" adverse_value="-24.2276" passive_da_buy_value="24.2276" passive_da_sell_value="-24.2276" />
+    <p ts="2026-12-30T09:15:00Z" extractable_value="36.8336" adverse_value="-36.8336" passive_da_buy_value="36.8336" passive_da_sell_value="-36.8336" />
+    <p ts="2026-12-30T09:30:00Z" extractable_value="36.3467" adverse_value="-36.3467" passive_da_buy_value="36.3467" passive_da_sell_value="-36.3467" />
+    <p ts="2026-12-30T09:45:00Z" extractable_value="3.6633" adverse_value="-3.6633" passive_da_buy_value="3.6633" passive_da_sell_value="-3.6633" />
+    <p ts="2026-12-30T10:00:00Z" extractable_value="25.3382" adverse_value="-25.3382" passive_da_buy_value="25.3382" passive_da_sell_value="-25.3382" />
+    <p ts="2026-12-30T10:15:00Z" extractable_value="25.6207" adverse_value="-25.6207" passive_da_buy_value="25.6207" passive_da_sell_value="-25.6207" />
+    <p ts="2026-12-30T10:30:00Z" extractable_value="2.8864" adverse_value="-2.8864" passive_da_buy_value="2.8864" passive_da_sell_value="-2.8864" />
+    <p ts="2026-12-30T10:45:00Z" extractable_value="41.9527" adverse_value="-41.9527" passive_da_buy_value="41.9527" passive_da_sell_value="-41.9527" />
+    <p ts="2026-12-30T11:00:00Z" extractable_value="36.8392" adverse_value="-36.8392" passive_da_buy_value="36.8392" passive_da_sell_value="-36.8392" />
+    <p ts="2026-12-30T11:15:00Z" extractable_value="37.3193" adverse_value="-37.3193" passive_da_buy_value="37.3193" passive_da_sell_value="-37.3193" />
+    <p ts="2026-12-30T11:30:00Z" extractable_value="36.9629" adverse_value="-36.9629" passive_da_buy_value="36.9629" passive_da_sell_value="-36.9629" />
+    <p ts="2026-12-30T11:45:00Z" extractable_value="36.7186" adverse_value="-36.7186" passive_da_buy_value="36.7186" passive_da_sell_value="-36.7186" />
+    <p ts="2026-12-30T12:00:00Z" extractable_value="21.1139" adverse_value="-21.1139" passive_da_buy_value="21.1139" passive_da_sell_value="-21.1139" />
+    <p ts="2026-12-30T12:15:00Z" extractable_value="32.2451" adverse_value="-32.2451" passive_da_buy_value="32.2451" passive_da_sell_value="-32.2451" />
+    <p ts="2026-12-30T12:30:00Z" extractable_value="36.5994" adverse_value="-36.5994" passive_da_buy_value="36.5994" passive_da_sell_value="-36.5994" />
+    <p ts="2026-12-30T12:45:00Z" extractable_value="34.2713" adverse_value="-34.2713" passive_da_buy_value="34.2713" passive_da_sell_value="-34.2713" />
+    <p ts="2026-12-30T13:00:00Z" extractable_value="13.8695" adverse_value="-13.8695" passive_da_buy_value="-13.8695" passive_da_sell_value="13.8695" />
+    <p ts="2026-12-30T13:15:00Z" extractable_value="29.8384" adverse_value="-29.8384" passive_da_buy_value="29.8384" passive_da_sell_value="-29.8384" />
+    <p ts="2026-12-30T13:30:00Z" extractable_value="28.9982" adverse_value="-28.9982" passive_da_buy_value="-28.9982" passive_da_sell_value="28.9982" />
+    <p ts="2026-12-30T13:45:00Z" extractable_value="4.5721" adverse_value="-4.5721" passive_da_buy_value="-4.5721" passive_da_sell_value="4.5721" />
+    <p ts="2026-12-30T14:00:00Z" extractable_value="13.2635" adverse_value="-13.2635" passive_da_buy_value="13.2635" passive_da_sell_value="-13.2635" />
+    <p ts="2026-12-30T14:15:00Z" extractable_value="9.1695" adverse_value="-9.1695" passive_da_buy_value="9.1695" passive_da_sell_value="-9.1695" />
+    <p ts="2026-12-30T14:30:00Z" extractable_value="2.4462" adverse_value="-2.4462" passive_da_buy_value="2.4462" passive_da_sell_value="-2.4462" />
+    <p ts="2026-12-30T14:45:00Z" extractable_value="25.0393" adverse_value="-25.0393" passive_da_buy_value="25.0393" passive_da_sell_value="-25.0393" />
+    <p ts="2026-12-30T15:00:00Z" extractable_value="2.7524" adverse_value="-2.7524" passive_da_buy_value="2.7524" passive_da_sell_value="-2.7524" />
+    <p ts="2026-12-30T15:15:00Z" extractable_value="14.3338" adverse_value="-14.3338" passive_da_buy_value="14.3338" passive_da_sell_value="-14.3338" />
+    <p ts="2026-12-30T15:30:00Z" extractable_value="5.7763" adverse_value="-5.7763" passive_da_buy_value="5.7763" passive_da_sell_value="-5.7763" />
+    <p ts="2026-12-30T15:45:00Z" extractable_value="10.4951" adverse_value="-10.4951" passive_da_buy_value="10.4951" passive_da_sell_value="-10.4951" />
+    <p ts="2026-12-30T16:00:00Z" extractable_value="17.7723" adverse_value="-17.7723" passive_da_buy_value="17.7723" passive_da_sell_value="-17.7723" />
+    <p ts="2026-12-30T16:15:00Z" extractable_value="16.4143" adverse_value="-16.4143" passive_da_buy_value="16.4143" passive_da_sell_value="-16.4143" />
+    <p ts="2026-12-30T16:30:00Z" extractable_value="2.3090" adverse_value="-2.3090" passive_da_buy_value="-2.3090" passive_da_sell_value="2.3090" />
+    <p ts="2026-12-30T16:45:00Z" extractable_value="14.3215" adverse_value="-14.3215" passive_da_buy_value="14.3215" passive_da_sell_value="-14.3215" />
+    <p ts="2026-12-30T17:00:00Z" extractable_value="23.5943" adverse_value="-23.5943" passive_da_buy_value="23.5943" passive_da_sell_value="-23.5943" />
+    <p ts="2026-12-30T17:15:00Z" extractable_value="23.9157" adverse_value="-23.9157" passive_da_buy_value="23.9157" passive_da_sell_value="-23.9157" />
+    <p ts="2026-12-30T17:30:00Z" extractable_value="27.1994" adverse_value="-27.1994" passive_da_buy_value="27.1994" passive_da_sell_value="-27.1994" />
+    <p ts="2026-12-30T17:45:00Z" extractable_value="36.7909" adverse_value="-36.7909" passive_da_buy_value="36.7909" passive_da_sell_value="-36.7909" />
+    <p ts="2026-12-30T18:00:00Z" extractable_value="28.3226" adverse_value="-28.3226" passive_da_buy_value="28.3226" passive_da_sell_value="-28.3226" />
+    <p ts="2026-12-30T18:15:00Z" extractable_value="43.6392" adverse_value="-43.6392" passive_da_buy_value="43.6392" passive_da_sell_value="-43.6392" />
+    <p ts="2026-12-30T18:30:00Z" extractable_value="65.7595" adverse_value="-65.7595" passive_da_buy_value="65.7595" passive_da_sell_value="-65.7595" />
+    <p ts="2026-12-30T18:45:00Z" extractable_value="26.9235" adverse_value="-26.9235" passive_da_buy_value="26.9235" passive_da_sell_value="-26.9235" />
+    <p ts="2026-12-30T19:00:00Z" extractable_value="28.4676" adverse_value="-28.4676" passive_da_buy_value="28.4676" passive_da_sell_value="-28.4676" />
+    <p ts="2026-12-30T19:15:00Z" extractable_value="26.7021" adverse_value="-26.7021" passive_da_buy_value="26.7021" passive_da_sell_value="-26.7021" />
+    <p ts="2026-12-30T19:30:00Z" extractable_value="25.4716" adverse_value="-25.4716" passive_da_buy_value="25.4716" passive_da_sell_value="-25.4716" />
+    <p ts="2026-12-30T19:45:00Z" extractable_value="25.1012" adverse_value="-25.1012" passive_da_buy_value="25.1012" passive_da_sell_value="-25.1012" />
+    <p ts="2026-12-30T20:00:00Z" extractable_value="100.8604" adverse_value="-100.8604" passive_da_buy_value="100.8604" passive_da_sell_value="-100.8604" />
+    <p ts="2026-12-30T20:15:00Z" extractable_value="30.2296" adverse_value="-30.2296" passive_da_buy_value="30.2296" passive_da_sell_value="-30.2296" />
+    <p ts="2026-12-30T20:30:00Z" extractable_value="28.6028" adverse_value="-28.6028" passive_da_buy_value="28.6028" passive_da_sell_value="-28.6028" />
+    <p ts="2026-12-30T20:45:00Z" extractable_value="23.6846" adverse_value="-23.6846" passive_da_buy_value="23.6846" passive_da_sell_value="-23.6846" />
+    <p ts="2026-12-30T21:00:00Z" extractable_value="14.3762" adverse_value="-14.3762" passive_da_buy_value="14.3762" passive_da_sell_value="-14.3762" />
+    <p ts="2026-12-30T21:15:00Z" extractable_value="21.4711" adverse_value="-21.4711" passive_da_buy_value="21.4711" passive_da_sell_value="-21.4711" />
+    <p ts="2026-12-30T21:30:00Z" extractable_value="2.8653" adverse_value="-2.8653" passive_da_buy_value="-2.8653" passive_da_sell_value="2.8653" />
+    <p ts="2026-12-30T21:45:00Z" extractable_value="4.8739" adverse_value="-4.8739" passive_da_buy_value="4.8739" passive_da_sell_value="-4.8739" />
+  </market>
+  <points strategy="trailing_bias" count="96" with_action="92" value="853.4466">
+    <p ts="2026-12-29T22:00:00Z" action="-1" value="38.8249" />
+    <p ts="2026-12-29T22:15:00Z" action="-1" value="29.8070" />
+    <p ts="2026-12-29T22:30:00Z" action="-1" value="16.6429" />
+    <p ts="2026-12-29T22:45:00Z" action="-1" value="9.7511" />
+    <p ts="2026-12-29T23:00:00Z" action="1" value="-31.2538" />
+    <p ts="2026-12-29T23:15:00Z" action="1" value="-31.3013" />
+    <p ts="2026-12-29T23:30:00Z" action="1" value="-28.5367" />
+    <p ts="2026-12-29T23:45:00Z" action="1" value="-26.6570" />
+    <p ts="2026-12-30T00:00:00Z" action="1" value="-29.4688" />
+    <p ts="2026-12-30T00:15:00Z" action="1" value="-27.6194" />
+    <p ts="2026-12-30T00:30:00Z" action="1" value="-25.5373" />
+    <p ts="2026-12-30T00:45:00Z" action="1" value="-26.0779" />
+    <p ts="2026-12-30T01:00:00Z" action="-1" value="24.8273" />
+    <p ts="2026-12-30T01:15:00Z" action="-1" value="25.1277" />
+    <p ts="2026-12-30T01:30:00Z" action="-1" value="28.7466" />
+    <p ts="2026-12-30T01:45:00Z" action="-1" value="26.0878" />
+    <p ts="2026-12-30T02:00:00Z" action="1" value="-25.0538" />
+    <p ts="2026-12-30T02:15:00Z" action="1" value="-26.0603" />
+    <p ts="2026-12-30T02:30:00Z" action="1" value="-14.3847" />
+    <p ts="2026-12-30T02:45:00Z" action="1" value="-25.5780" />
+    <p ts="2026-12-30T03:00:00Z" action="1" value="-23.9806" />
+    <p ts="2026-12-30T03:15:00Z" action="1" value="-14.2617" />
+    <p ts="2026-12-30T03:30:00Z" action="1" value="8.5991" />
+    <p ts="2026-12-30T03:45:00Z" action="1" value="5.8790" />
+    <p ts="2026-12-30T04:00:00Z" action="-1" value="-1.1362" />
+    <p ts="2026-12-30T04:15:00Z" action="-1" value="-0.2654" />
+    <p ts="2026-12-30T04:30:00Z" action="-1" value="-0.1092" />
+    <p ts="2026-12-30T04:45:00Z" action="-1" value="30.5463" />
+    <p ts="2026-12-30T05:00:00Z" action="1" value="-24.5893" />
+    <p ts="2026-12-30T05:15:00Z" action="1" value="10.4467" />
+    <p ts="2026-12-30T05:30:00Z" action="1" value="20.2570" />
+    <p ts="2026-12-30T05:45:00Z" action="1" value="47.3825" />
+    <p ts="2026-12-30T06:00:00Z" action="1" value="6.8700" />
+    <p ts="2026-12-30T06:15:00Z" action="1" value="20.1204" />
+    <p ts="2026-12-30T06:30:00Z" action="1" value="23.5173" />
+    <p ts="2026-12-30T06:45:00Z" action="1" value="30.3585" />
+    <p ts="2026-12-30T07:00:00Z" action="-1" value="-25.6540" />
+    <p ts="2026-12-30T07:15:00Z" action="-1" value="-26.5836" />
+    <p ts="2026-12-30T07:30:00Z" action="-1" value="5.8769" />
+    <p ts="2026-12-30T07:45:00Z" action="-1" value="18.5539" />
+    <p ts="2026-12-30T08:00:00Z" action="1" value="-21.5660" />
+    <p ts="2026-12-30T08:15:00Z" action="1" value="23.3548" />
+    <p ts="2026-12-30T08:30:00Z" action="1" value="21.6420" />
+    <p ts="2026-12-30T08:45:00Z" action="1" value="-23.9601" />
+    <p ts="2026-12-30T09:00:00Z" />
+    <p ts="2026-12-30T09:15:00Z" />
+    <p ts="2026-12-30T09:30:00Z" />
+    <p ts="2026-12-30T09:45:00Z" />
+    <p ts="2026-12-30T10:00:00Z" action="1" value="25.3382" />
+    <p ts="2026-12-30T10:15:00Z" action="1" value="25.6207" />
+    <p ts="2026-12-30T10:30:00Z" action="1" value="2.8864" />
+    <p ts="2026-12-30T10:45:00Z" action="1" value="41.9527" />
+    <p ts="2026-12-30T11:00:00Z" action="1" value="36.8392" />
+    <p ts="2026-12-30T11:15:00Z" action="1" value="37.3193" />
+    <p ts="2026-12-30T11:30:00Z" action="1" value="36.9629" />
+    <p ts="2026-12-30T11:45:00Z" action="1" value="36.7186" />
+    <p ts="2026-12-30T12:00:00Z" action="1" value="21.1139" />
+    <p ts="2026-12-30T12:15:00Z" action="1" value="32.2451" />
+    <p ts="2026-12-30T12:30:00Z" action="1" value="36.5994" />
+    <p ts="2026-12-30T12:45:00Z" action="1" value="34.2713" />
+    <p ts="2026-12-30T13:00:00Z" action="1" value="-13.8695" />
+    <p ts="2026-12-30T13:15:00Z" action="1" value="29.8384" />
+    <p ts="2026-12-30T13:30:00Z" action="1" value="-28.9982" />
+    <p ts="2026-12-30T13:45:00Z" action="1" value="-4.5721" />
+    <p ts="2026-12-30T14:00:00Z" action="1" value="13.2635" />
+    <p ts="2026-12-30T14:15:00Z" action="1" value="9.1695" />
+    <p ts="2026-12-30T14:30:00Z" action="1" value="2.4462" />
+    <p ts="2026-12-30T14:45:00Z" action="1" value="25.0393" />
+    <p ts="2026-12-30T15:00:00Z" action="1" value="2.7524" />
+    <p ts="2026-12-30T15:15:00Z" action="1" value="14.3338" />
+    <p ts="2026-12-30T15:30:00Z" action="1" value="5.7763" />
+    <p ts="2026-12-30T15:45:00Z" action="1" value="10.4951" />
+    <p ts="2026-12-30T16:00:00Z" action="1" value="17.7723" />
+    <p ts="2026-12-30T16:15:00Z" action="1" value="16.4143" />
+    <p ts="2026-12-30T16:30:00Z" action="1" value="-2.3090" />
+    <p ts="2026-12-30T16:45:00Z" action="1" value="14.3215" />
+    <p ts="2026-12-30T17:00:00Z" action="-1" value="-23.5943" />
+    <p ts="2026-12-30T17:15:00Z" action="-1" value="-23.9157" />
+    <p ts="2026-12-30T17:30:00Z" action="-1" value="-27.1994" />
+    <p ts="2026-12-30T17:45:00Z" action="-1" value="-36.7909" />
+    <p ts="2026-12-30T18:00:00Z" action="1" value="28.3226" />
+    <p ts="2026-12-30T18:15:00Z" action="1" value="43.6392" />
+    <p ts="2026-12-30T18:30:00Z" action="1" value="65.7595" />
+    <p ts="2026-12-30T18:45:00Z" action="1" value="26.9235" />
+    <p ts="2026-12-30T19:00:00Z" action="1" value="28.4676" />
+    <p ts="2026-12-30T19:15:00Z" action="1" value="26.7021" />
+    <p ts="2026-12-30T19:30:00Z" action="1" value="25.4716" />
+    <p ts="2026-12-30T19:45:00Z" action="1" value="25.1012" />
+    <p ts="2026-12-30T20:00:00Z" action="1" value="100.8604" />
+    <p ts="2026-12-30T20:15:00Z" action="1" value="30.2296" />
+    <p ts="2026-12-30T20:30:00Z" action="1" value="28.6028" />
+    <p ts="2026-12-30T20:45:00Z" action="1" value="23.6846" />
+    <p ts="2026-12-30T21:00:00Z" action="1" value="14.3762" />
+    <p ts="2026-12-30T21:15:00Z" action="1" value="21.4711" />
+    <p ts="2026-12-30T21:30:00Z" action="1" value="-2.8653" />
+    <p ts="2026-12-30T21:45:00Z" action="1" value="4.8739" />
+  </points>
+  <points strategy="logistic_regression_always_trades" model="logreg_RO_v1" count="96" with_action="94" value="-706.0244">
+    <p ts="2026-12-29T22:00:00Z" action="-1" filled_action="-1" value="38.8249" />
+    <p ts="2026-12-29T22:15:00Z" action="-1" filled_action="-1" value="29.8070" />
+    <p ts="2026-12-29T22:30:00Z" action="-1" filled_action="-1" value="16.6429" />
+    <p ts="2026-12-29T22:45:00Z" action="-1" filled_action="-1" value="9.7511" />
+    <p ts="2026-12-29T23:00:00Z" action="-1" filled_action="-1" value="31.2538" />
+    <p ts="2026-12-29T23:15:00Z" action="-1" filled_action="-1" value="31.3013" />
+    <p ts="2026-12-29T23:30:00Z" action="1" filled_action="1" value="-28.5367" />
+    <p ts="2026-12-29T23:45:00Z" action="1" filled_action="1" value="-26.6570" />
+    <p ts="2026-12-30T00:00:00Z" action="-1" filled_action="-1" value="29.4688" />
+    <p ts="2026-12-30T00:15:00Z" action="-1" filled_action="-1" value="27.6194" />
+    <p ts="2026-12-30T00:30:00Z" action="-1" filled_action="-1" value="25.5373" />
+    <p ts="2026-12-30T00:45:00Z" action="-1" filled_action="-1" value="26.0779" />
+    <p ts="2026-12-30T01:00:00Z" action="-1" filled_action="-1" value="24.8273" />
+    <p ts="2026-12-30T01:15:00Z" action="-1" filled_action="-1" value="25.1277" />
+    <p ts="2026-12-30T01:30:00Z" action="-1" filled_action="-1" value="28.7466" />
+    <p ts="2026-12-30T01:45:00Z" action="-1" filled_action="-1" value="26.0878" />
+    <p ts="2026-12-30T02:00:00Z" action="-1" filled_action="-1" value="25.0538" />
+    <p ts="2026-12-30T02:15:00Z" action="-1" filled_action="-1" value="26.0603" />
+    <p ts="2026-12-30T02:30:00Z" action="-1" filled_action="-1" value="14.3847" />
+    <p ts="2026-12-30T02:45:00Z" action="-1" filled_action="-1" value="25.5780" />
+    <p ts="2026-12-30T03:00:00Z" action="-1" filled_action="-1" value="23.9806" />
+    <p ts="2026-12-30T03:15:00Z" action="-1" filled_action="-1" value="14.2617" />
+    <p ts="2026-12-30T03:30:00Z" action="-1" filled_action="-1" value="-8.5991" />
+    <p ts="2026-12-30T03:45:00Z" action="-1" filled_action="-1" value="-5.8790" />
+    <p ts="2026-12-30T04:00:00Z" action="-1" filled_action="-1" value="-1.1362" />
+    <p ts="2026-12-30T04:15:00Z" action="-1" filled_action="-1" value="-0.2654" />
+    <p ts="2026-12-30T04:30:00Z" action="-1" filled_action="-1" value="-0.1092" />
+    <p ts="2026-12-30T04:45:00Z" action="-1" filled_action="-1" value="30.5463" />
+    <p ts="2026-12-30T05:00:00Z" action="-1" filled_action="-1" value="24.5893" />
+    <p ts="2026-12-30T05:15:00Z" action="-1" filled_action="-1" value="-10.4467" />
+    <p ts="2026-12-30T05:30:00Z" action="1" filled_action="1" value="20.2570" />
+    <p ts="2026-12-30T05:45:00Z" action="1" filled_action="1" value="47.3825" />
+    <p ts="2026-12-30T06:00:00Z" action="-1" filled_action="-1" value="-6.8700" />
+    <p ts="2026-12-30T06:15:00Z" action="-1" filled_action="-1" value="-20.1204" />
+    <p ts="2026-12-30T06:30:00Z" action="-1" filled_action="-1" value="-23.5173" />
+    <p ts="2026-12-30T06:45:00Z" action="-1" filled_action="-1" value="-30.3585" />
+    <p ts="2026-12-30T07:00:00Z" action="-1" filled_action="-1" value="-25.6540" />
+    <p ts="2026-12-30T07:15:00Z" action="-1" filled_action="-1" value="-26.5836" />
+    <p ts="2026-12-30T07:30:00Z" action="-1" filled_action="-1" value="5.8769" />
+    <p ts="2026-12-30T07:45:00Z" action="-1" filled_action="-1" value="18.5539" />
+    <p ts="2026-12-30T08:00:00Z" action="-1" filled_action="-1" value="21.5660" />
+    <p ts="2026-12-30T08:15:00Z" action="-1" filled_action="-1" value="-23.3548" />
+    <p ts="2026-12-30T08:30:00Z" action="-1" filled_action="-1" value="-21.6420" />
+    <p ts="2026-12-30T08:45:00Z" action="-1" filled_action="-1" value="23.9601" />
+    <p ts="2026-12-30T09:00:00Z" action="-1" filled_action="-1" value="-24.2276" />
+    <p ts="2026-12-30T09:15:00Z" />
+    <p ts="2026-12-30T09:30:00Z" action="-1" filled_action="-1" value="-36.3467" />
+    <p ts="2026-12-30T09:45:00Z" />
+    <p ts="2026-12-30T10:00:00Z" action="-1" filled_action="-1" value="-25.3382" />
+    <p ts="2026-12-30T10:15:00Z" action="-1" filled_action="-1" value="-25.6207" />
+    <p ts="2026-12-30T10:30:00Z" action="-1" filled_action="-1" value="-2.8864" />
+    <p ts="2026-12-30T10:45:00Z" action="-1" filled_action="-1" value="-41.9527" />
+    <p ts="2026-12-30T11:00:00Z" action="-1" filled_action="-1" value="-36.8392" />
+    <p ts="2026-12-30T11:15:00Z" action="-1" filled_action="-1" value="-37.3193" />
+    <p ts="2026-12-30T11:30:00Z" action="-1" filled_action="-1" value="-36.9629" />
+    <p ts="2026-12-30T11:45:00Z" action="-1" filled_action="-1" value="-36.7186" />
+    <p ts="2026-12-30T12:00:00Z" action="-1" filled_action="-1" value="-21.1139" />
+    <p ts="2026-12-30T12:15:00Z" action="-1" filled_action="-1" value="-32.2451" />
+    <p ts="2026-12-30T12:30:00Z" action="-1" filled_action="-1" value="-36.5994" />
+    <p ts="2026-12-30T12:45:00Z" action="-1" filled_action="-1" value="-34.2713" />
+    <p ts="2026-12-30T13:00:00Z" action="-1" filled_action="-1" value="13.8695" />
+    <p ts="2026-12-30T13:15:00Z" action="-1" filled_action="-1" value="-29.8384" />
+    <p ts="2026-12-30T13:30:00Z" action="-1" filled_action="-1" value="28.9982" />
+    <p ts="2026-12-30T13:45:00Z" action="-1" filled_action="-1" value="4.5721" />
+    <p ts="2026-12-30T14:00:00Z" action="-1" filled_action="-1" value="-13.2635" />
+    <p ts="2026-12-30T14:15:00Z" action="-1" filled_action="-1" value="-9.1695" />
+    <p ts="2026-12-30T14:30:00Z" action="-1" filled_action="-1" value="-2.4462" />
+    <p ts="2026-12-30T14:45:00Z" action="-1" filled_action="-1" value="-25.0393" />
+    <p ts="2026-12-30T15:00:00Z" action="-1" filled_action="-1" value="-2.7524" />
+    <p ts="2026-12-30T15:15:00Z" action="-1" filled_action="-1" value="-14.3338" />
+    <p ts="2026-12-30T15:30:00Z" action="-1" filled_action="-1" value="-5.7763" />
+    <p ts="2026-12-30T15:45:00Z" action="-1" filled_action="-1" value="-10.4951" />
+    <p ts="2026-12-30T16:00:00Z" action="-1" filled_action="-1" value="-17.7723" />
+    <p ts="2026-12-30T16:15:00Z" action="-1" filled_action="-1" value="-16.4143" />
+    <p ts="2026-12-30T16:30:00Z" action="-1" filled_action="-1" value="2.3090" />
+    <p ts="2026-12-30T16:45:00Z" action="-1" filled_action="-1" value="-14.3215" />
+    <p ts="2026-12-30T17:00:00Z" action="-1" filled_action="-1" value="-23.5943" />
+    <p ts="2026-12-30T17:15:00Z" action="-1" filled_action="-1" value="-23.9157" />
+    <p ts="2026-12-30T17:30:00Z" action="-1" filled_action="-1" value="-27.1994" />
+    <p ts="2026-12-30T17:45:00Z" action="-1" filled_action="-1" value="-36.7909" />
+    <p ts="2026-12-30T18:00:00Z" action="-1" filled_action="-1" value="-28.3226" />
+    <p ts="2026-12-30T18:15:00Z" action="-1" filled_action="-1" value="-43.6392" />
+    <p ts="2026-12-30T18:30:00Z" action="-1" filled_action="-1" value="-65.7595" />
+    <p ts="2026-12-30T18:45:00Z" action="-1" filled_action="-1" value="-26.9235" />
+    <p ts="2026-12-30T19:00:00Z" action="-1" filled_action="-1" value="-28.4676" />
+    <p ts="2026-12-30T19:15:00Z" action="-1" filled_action="-1" value="-26.7021" />
+    <p ts="2026-12-30T19:30:00Z" action="-1" filled_action="-1" value="-25.4716" />
+    <p ts="2026-12-30T19:45:00Z" action="-1" filled_action="-1" value="-25.1012" />
+    <p ts="2026-12-30T20:00:00Z" action="-1" filled_action="-1" value="-100.8604" />
+    <p ts="2026-12-30T20:15:00Z" action="-1" filled_action="-1" value="-30.2296" />
+    <p ts="2026-12-30T20:30:00Z" action="-1" filled_action="-1" value="-28.6028" />
+    <p ts="2026-12-30T20:45:00Z" action="-1" filled_action="-1" value="-23.6846" />
+    <p ts="2026-12-30T21:00:00Z" action="-1" filled_action="-1" value="-14.3762" />
+    <p ts="2026-12-30T21:15:00Z" action="-1" filled_action="-1" value="-21.4711" />
+    <p ts="2026-12-30T21:30:00Z" action="1" filled_action="1" value="-2.8653" />
+    <p ts="2026-12-30T21:45:00Z" action="1" filled_action="1" value="4.8739" />
+  </points>
+  <points strategy="logistic_regression_sens" model="logreg_RO_v1" count="96" with_action="94" value="-754.9627">
+    <p ts="2026-12-29T22:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-29T22:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-29T22:30:00Z" action="-1" filled_action="-1" value="16.6429" />
+    <p ts="2026-12-29T22:45:00Z" action="-1" filled_action="-1" value="9.7511" />
+    <p ts="2026-12-29T23:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-29T23:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-29T23:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-29T23:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T00:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T00:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T00:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T00:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T01:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T01:15:00Z" action="-1" filled_action="-1" value="25.1277" />
+    <p ts="2026-12-30T01:30:00Z" action="-1" filled_action="-1" value="28.7466" />
+    <p ts="2026-12-30T01:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T02:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T02:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T02:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T02:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T03:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T03:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T03:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T03:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T04:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T04:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T04:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T04:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T05:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T05:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T05:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T05:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T06:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T06:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T06:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T06:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T07:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T07:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T07:30:00Z" action="-1" filled_action="-1" value="5.8769" />
+    <p ts="2026-12-30T07:45:00Z" action="-1" filled_action="-1" value="18.5539" />
+    <p ts="2026-12-30T08:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T08:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T08:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T08:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T09:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T09:15:00Z" />
+    <p ts="2026-12-30T09:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T09:45:00Z" />
+    <p ts="2026-12-30T10:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T10:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T10:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T10:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T11:00:00Z" action="-1" filled_action="-1" value="-36.8392" />
+    <p ts="2026-12-30T11:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T11:30:00Z" action="-1" filled_action="-1" value="-36.9629" />
+    <p ts="2026-12-30T11:45:00Z" action="-1" filled_action="-1" value="-36.7186" />
+    <p ts="2026-12-30T12:00:00Z" action="-1" filled_action="-1" value="-21.1139" />
+    <p ts="2026-12-30T12:15:00Z" action="-1" filled_action="-1" value="-32.2451" />
+    <p ts="2026-12-30T12:30:00Z" action="-1" filled_action="-1" value="-36.5994" />
+    <p ts="2026-12-30T12:45:00Z" action="-1" filled_action="-1" value="-34.2713" />
+    <p ts="2026-12-30T13:00:00Z" action="-1" filled_action="-1" value="13.8695" />
+    <p ts="2026-12-30T13:15:00Z" action="-1" filled_action="-1" value="-29.8384" />
+    <p ts="2026-12-30T13:30:00Z" action="-1" filled_action="-1" value="28.9982" />
+    <p ts="2026-12-30T13:45:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T14:00:00Z" action="-1" filled_action="-1" value="-13.2635" />
+    <p ts="2026-12-30T14:15:00Z" action="-1" filled_action="-1" value="-9.1695" />
+    <p ts="2026-12-30T14:30:00Z" action="-1" filled_action="-1" value="-2.4462" />
+    <p ts="2026-12-30T14:45:00Z" action="-1" filled_action="-1" value="-25.0393" />
+    <p ts="2026-12-30T15:00:00Z" action="-1" filled_action="-1" value="-2.7524" />
+    <p ts="2026-12-30T15:15:00Z" action="-1" filled_action="-1" value="-14.3338" />
+    <p ts="2026-12-30T15:30:00Z" action="-1" filled_action="-1" value="-5.7763" />
+    <p ts="2026-12-30T15:45:00Z" action="-1" filled_action="-1" value="-10.4951" />
+    <p ts="2026-12-30T16:00:00Z" action="-1" filled_action="-1" value="-17.7723" />
+    <p ts="2026-12-30T16:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T16:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T16:45:00Z" action="-1" filled_action="-1" value="-14.3215" />
+    <p ts="2026-12-30T17:00:00Z" action="-1" filled_action="-1" value="-23.5943" />
+    <p ts="2026-12-30T17:15:00Z" action="-1" filled_action="-1" value="-23.9157" />
+    <p ts="2026-12-30T17:30:00Z" action="-1" filled_action="-1" value="-27.1994" />
+    <p ts="2026-12-30T17:45:00Z" action="-1" filled_action="-1" value="-36.7909" />
+    <p ts="2026-12-30T18:00:00Z" action="-1" filled_action="-1" value="-28.3226" />
+    <p ts="2026-12-30T18:15:00Z" action="-1" filled_action="-1" value="-43.6392" />
+    <p ts="2026-12-30T18:30:00Z" action="-1" filled_action="-1" value="-65.7595" />
+    <p ts="2026-12-30T18:45:00Z" action="-1" filled_action="-1" value="-26.9235" />
+    <p ts="2026-12-30T19:00:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T19:15:00Z" action="-1" filled_action="-1" value="-26.7021" />
+    <p ts="2026-12-30T19:30:00Z" action="-1" filled_action="-1" value="-25.4716" />
+    <p ts="2026-12-30T19:45:00Z" action="-1" filled_action="-1" value="-25.1012" />
+    <p ts="2026-12-30T20:00:00Z" action="-1" filled_action="-1" value="-100.8604" />
+    <p ts="2026-12-30T20:15:00Z" action="-1" filled_action="-1" value="-30.2296" />
+    <p ts="2026-12-30T20:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T20:45:00Z" action="-1" filled_action="-1" value="-23.6846" />
+    <p ts="2026-12-30T21:00:00Z" action="-1" filled_action="-1" value="-14.3762" />
+    <p ts="2026-12-30T21:15:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T21:30:00Z" action="0" filled_action="0" value="0.0000" />
+    <p ts="2026-12-30T21:45:00Z" action="0" filled_action="0" value="0.0000" />
+  </points>
+</tradinglab>
